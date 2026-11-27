@@ -130,6 +130,59 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of a safe portfolio item
+
+A portfolio should prove reasoning without exposing anyone's records. The safe unit is a synthetic case with a known answer, a method note, and a source list. If an item needs a real customer artefact to make sense, it is not a portfolio item; it is a disclosure risk.
+
+| Item | Technical content | Disclosure risk | Safe substitute |
+|---|---|---|---|
+| Case question | One bounded decision with a stated mandate | Names a real organisation | Invent an organisation and role |
+| Artefact set | Synthetic records with identifiers | Copied from real evidence | Generate records yourself |
+| Timestamp table | Clock value, source and assumption | Real event times | Shift dates and keep relationships |
+| Claim map | Observed, inferred, unverified labels | Real people named | Use role labels |
+| Report excerpt | Bounded finding with limitation | Confidential wording | Rewrite in your own words |
+| Method note | Why each step was chosen | Proprietary process | Describe the decision, not the internal tool |
+| Ground truth | Known answer and comparison | Answer from a real case | Create your own answer first |
+
+### Worked synthetic portfolio entry
+
+An entry begins with a fictional mandate for a fictional organisation and one question about a configuration record. The artefact set is generated in a lab: three records with identifiers and a stated snapshot time. The timestamp table lists each clock value, its source and the assumption used for comparison. The claim map separates one observation from one inference and lists one unverified item. The report excerpt states what the records showed and stops before intent. The method note explains why a second source was checked and what would have changed the conclusion. The ground-truth sheet states the designed answer and the learner's actual answer, including the difference. Nothing in the entry identifies a real person, organisation, provider or case. A reviewer can challenge the reasoning because the sources and assumptions are visible, without needing access to anyone else's confidential material. That is the whole point of a safe portfolio.
+
+### Signals to remove or rewrite an item
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| Real name in a record | Disclosure risk | It is already public | Replace with a role label |
+| Provider or tool branding dominates | Marketing, not reasoning | Tool is incidental | Move the method note forward |
+| No known answer | Cannot show correctness | Answer is held privately | Build a synthetic case with a known answer |
+| No limitation section | Overstated finding | Writer forgot | Add one explicit limitation |
+
+Before publishing any item, apply one test: could a reader reconstruct a real person or case from it? If yes, replace the detail and keep the reasoning. Your portfolio should demonstrate judgement, not access.
+
+---
+
+## Fields a reviewer will look for
+
+These fields are what a reviewer will look at when checking a portfolio entry against its synthetic case record. They describe labels, redaction, and grading limits, not methods for handling real material.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Case ID | Indexes the practice scenario in the portfolio | CASE-SYN-021 | That the scenario reflects a real incident |
+| Synthetic artefact ID | Points to a made-up item used for study | ART-SYN-021-04 | That the item came from a real system |
+| Role label | Marks the viewpoint assigned in the exercise | Reviewer, not operator | That the person held that role at work |
+| Redaction note | Records which fields were hidden in the copy | Hidden: name, IP, account | That no private data remains anywhere |
+| Ground-truth answer | Stores the expected answer key for grading | Key: two matching timestamps | That the answer fits other cases |
+| Disclosure check | Shows the sharing decision for the record | Share class: teaching only | That the record is safe for every audience |
+
+### Interpretation errors to avoid
+
+- Treating a case ID as a real case number. It only indexes a teaching scenario.
+- Calling a synthetic artefact real evidence. The ID marks a study item, not provenance.
+- Reading a redaction note as a guarantee of privacy. It lists intended hidden fields only.
+- Using a ground-truth answer as a universal rule. It is valid for that synthetic case only.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -511,46 +564,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

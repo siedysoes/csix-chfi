@@ -24,10 +24,13 @@ linimasa, memori, jaringan, web, seluler, dan cloud, bagaimana menulis temuan
 yang tahan pemeriksaan, serta bagaimana membangun portofolio yang aman.
 
 Setiap artikel adalah **panduan belajar lengkap** (sekitar 4.200–5.500 kata)
-dengan tujuan belajar, penjelasan mendalam, tabel, diagram keputusan ASCII,
-studi kasus fiktif, latihan skenario beserta kunci jawaban, templat yang bisa
-disalin, glosarium, dan catatan verifikasi bertanggal. Materi ini dibuat untuk
-dipelajari, bukan dibaca sekilas.
+dengan tujuan belajar, blok kedalaman teknis wajib (kolom artefak konkret,
+nilai contoh sintetis, rekaman kerja, pemeriksaan penentang, dan jebakan
+interpretasi), diagram keputusan ASCII, studi kasus fiktif, latihan skenario
+beserta kunci jawaban, templat yang bisa disalin, glosarium, dan catatan
+verifikasi bertanggal. Materi ini dibuat untuk dipelajari, bukan dibaca sekilas.
+[Standar penulisan](WRITING-STANDARD.md) menolak isi umum yang datar: minimal
+60% setiap artikel harus spesifik untuk topiknya.
 
 > ⚠️ **Sumber belajar independen.** CHFI, EC-Council, dan nama kredensial atau
 > produk lainnya adalah merek dagang milik pemiliknya. Proyek ini **tidak resmi**

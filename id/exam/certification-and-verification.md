@@ -133,6 +133,59 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis catatan verifikasi
+
+Verifikasi adalah masalah penanganan sumber. Sebuah klaim hanya seberat tangga sumbernya dan tanggal pengamatannya. Topik ini bukan menghafal fakta program, melainkan membangun catatan yang tetap bertahan ketika seseorang bertanya dari mana fakta itu berasal.
+
+| Tingkat sumber | Yang bisa didukung | Yang tidak bisa didukung | Catatan yang dicatat |
+|---|---|---|---|
+| Halaman sertifikasi resmi | Keberadaan program dan kata-kata terkini | Hasil atau jaminan pribadi | URL dan tanggal pengecekan |
+| Kebijakan kandidat yang ditautkan | Pernyataan prosedur dari penerbit | Tafsir tidak resmi | Judul pasti kebijakan dan tanggal |
+| Standar publik | Bahasa metode umum dan definisi | Aturan program khusus vendor | Edisi dan status adopsi |
+| Halaman pelatihan vendor | Deskripsi penawaran pelatihan | Penilaian kualitas independen | Label pemasaran dan tanggal |
+| Kisah pembelajar | Pengalaman satu orang | Kebijakan atau hasil umum | Anekdot, bukan bukti |
+| Konsensus forum | Hipotesis untuk dicek | Otoritas | Jumlah pengulangan bukan sumber |
+| Tangkapan layar bertanggal | Apa yang ditampilkan halaman saat itu | Apa yang dikatakan hari ini | Tanggal tangkapan dan URL halaman |
+
+### Studi verifikasi sintetis
+
+Sebuah kelompok belajar mengulang tiga klaim: program memiliki jumlah soal tetap, nilai lulus bersifat permanen, dan paket pelatihan tertentu wajib. Pembelajar menulis catatan verifikasi alih-alih menerima atau menolak dari ingatan. Untuk setiap klaim ia menyebut tingkat sumbernya. Ketiganya tidak memiliki pernyataan resmi bertanggal di catatan, maka ketiganya berlabel belum-diverifikasi. Klaim keempat, bahwa program itu ada dan dijelaskan penerbit, didukung halaman resmi yang dicek pada tanggal bernama, maka berlabel teramati dengan keyakinan tinggi hanya untuk tanggal itu. Klaim kelima tentang prinsip preservasi umum ditelusuri ke standar publik, tetapi catatan mencatat edisinya belum-diverifikasi karena kelompok belum memeriksa edisi mana yang berlaku. Catatan diakhiri pengingat tinjau: buka ulang halaman resmi sebelum keputusan biaya atau jadwal. Hasil teknisnya bukan jawaban yang lebih panjang, melainkan tabel di mana setiap kalimat tahu sumber dan keyakinannya.
+
+### Sinyal yang menurunkan bobot klaim
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Catatan tanpa tanggal | Pengamatan lemah | Halaman bisa berubah | Tambahkan tanggal pengecekan |
+| Hanya tangkapan layar | Apa yang ditampilkan dulu | Kata-kata kini bisa beda | Bandingkan dengan halaman langsung |
+| Forum mengulang | Hipotesis | Salah paham bersama | Cari sumber penerbit |
+| PDF kebijakan tanpa versi | Lingkup kabur | Dokumen sudah digantikan | Temukan versi terkini |
+
+Pakai tangga ini setiap kali fakta yang cepat berubah muncul. Kebiasaan ini lebih berharga daripada satu fakta apa pun, karena bekerja untuk program berikutnya dan perubahan kebijakan berikutnya.
+
+---
+
+## Kolom sertifikasi dan verifikasi
+
+Kolom-kolom ini menggambarkan klaim dan batasnya secara konseptual. Kolom ini bukan proses penerbitan sertifikat.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| URL sumber | Menunjukkan halaman yang dikaitkan dengan klaim | https://example.org/policy/chfi-v3 | Bahwa halaman itu dapat diakses kemudian |
+| Tanggal pengecekan | Mencatat saat sumber diamati | 2026-11-28 | Bahwa halaman tidak pernah berubah |
+| Versi kebijakan | Menyebut edisi yang dipakai untuk klaim | v3.2, berlaku 2026-06-01 | Bahwa edisi sebelumnya sama |
+| Label klaim | Menyatakan kata sertifikasi yang sempit | kursus selesai, bukan sertifikat dimiliki | Bahwa sertifikat diberikan |
+| Tingkat keyakinan | Menunjukkan penilaian tinjauan, bukan fakta | sedang, sumber bertanggal | Bahwa penilaian itu disetujui semua |
+| Pemicu tinjauan | Menyebut yang memerlukan tinjauan ulang | perubahan versi kebijakan | Bahwa tinjauan sudah dilakukan |
+
+### Kesalahan tafsir sertifikasi
+
+- Menganggap URL sumber sebagai rekaman permanen. Pasangkan dengan tanggal pengecekan.
+- Membaca tanggal pengecekan sebagai bukti stabilitas. Tanggal itu menandai satu pengamatan.
+- Menyamakan kursus selesai dengan sertifikat yang diberikan. Jaga label klaim tetap tepat.
+- Menjadikan tingkat keyakinan sebagai kepastian. Itu penilaian dengan batas yang disebut.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -525,48 +578,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

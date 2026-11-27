@@ -127,6 +127,59 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of authority and custody
+
+Authority is not a feeling that the request is reasonable. It is a document with fields that can be read by someone who was not in the room. Custody is the same idea applied to objects: a dated chain that says who held what and why. These are technical controls even when the language is legal, because they determine which artefact may be examined, by whom, and with what limitation.
+
+| Field or record | Technical effect | Evidence to keep | Failure mode |
+|---|---|---|---|
+| Mandate identifier | Defines which question may be answered | Document number, date and named approver | Working from a verbal request |
+| Scope list | Names included systems and exclusions | Written in and out lists | Urgency silently widening the boundary |
+| Jurisdiction note | States which rules govern the data location | Named region and legal contact | Assuming one country's rules travel |
+| Third-party flag | Marks data belonging to people outside the case | Minimisation note and redaction plan | Collecting everything because it is easy |
+| Legal hold notice | Preserves records that would otherwise be deleted | Notice date and systems covered | Allowing routine deletion to continue |
+| Custody entry | Creates a dated handover for one object | Artefact ID, holder, time and reason | A gap that nobody can explain |
+| Privacy note | Limits what may be reported | Data classes and disclosure rule | Sharing more than the question needs |
+
+### Worked synthetic boundary
+
+A request asks an examiner to look at a cloud-backed mailbox for a former employee. The mandate names the organisation as custodian, the date of approval, and the exact question about business records. The scope includes the mailbox and its audit log, but excludes personal devices and family messages. The jurisdiction note records the region where the provider stores data and names the legal contact who confirmed the route. A third-party flag marks messages with other recipients, so the report plan will redact unrelated names. A legal hold notice is recorded with its date, and the retention rule that would otherwise delete old messages is noted as suspended for the covered systems. The first custody entry identifies the export object, its hash, the holder who delivered it, and the observation time. When the examiner finds a personal photograph in the export, they do not inspect it further; they record that an out-of-scope item appeared and escalate. The finding later addresses only the business question. The technical lesson is that the boundary produced a decision, not a debate about curiosity.
+
+### Signals that require a STOP or ESCALATE gate
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| Scope excludes the system in question | Do not examine it | The scope note is outdated | Ask for a written amendment |
+| Third-party data appears | Minimisation is required | The data is central to the question | Escalate with a specific description |
+| Clock or region changes between records | Comparison may be unsafe | A normal cross-region log | Normalise with a documented rule |
+| Custody gap | Chain is weak | The entry was misfiled | Locate the record or mark the gap |
+
+Treat every field above as something you can point to in a document. If you cannot, you are relying on trust rather than authority. That distinction is the practical core of ethics in this course.
+
+---
+
+## Legal and ethics fields
+
+These fields record the limits of authority and duty at a conceptual level. They are not legal advice.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Mandate ID | Links the review to a specific written authority | MAND-2026-117 | That the authority covers the full case |
+| Scope list | Enumerates object types included in the mandate | mail headers, calendar entries | That excluded types are irrelevant |
+| Jurisdiction note | Records the forum whose rules were considered | state A, workplace policy addendum | That a single forum governs every party |
+| Third-party flag | Marks data that belongs to non-parties | flag = third-party mixed | That consent was granted |
+| Legal-hold date | Records when preservation duty was noted | 2026-11-20 | That no earlier duty existed |
+| Custodian name | Names the role responsible for the record | records officer, unit B | That the person personally created the data |
+
+### Interpretation errors to avoid
+
+- Reading a mandate ID as unlimited permission. Check the scope list with it.
+- Treating a jurisdiction note as a universal rule. Other forums may differ.
+- Assuming a third-party flag settles consent. The flag records a category only.
+- Using a legal-hold date to deny earlier duties. It records a noted date, nothing more.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -507,46 +560,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

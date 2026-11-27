@@ -127,6 +127,59 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of a defensible conclusion
+
+A credential tells you that a bounded assessment happened. The useful part of CHFI is the set of technical judgements behind that assessment. Strip away the branding and a forensic conclusion is a chain of small objects: a source, an artefact identifier, a time, a integrity value, a custody entry, an observation, an inference, and a limitation. If any link is missing, the conclusion is not more persuasive; it is simply unsupported. Learn these objects first and tool names become secondary.
+
+| Object | What it records | Question it answers | Caveat |
+|---|---|---|---|
+| Source label | The system or record that supplied the artefact | Where did this come from and who controlled it | A screenshot without a source label is a recollection |
+| Artefact identifier | A name or path tied to one exact object | Which object was actually examined | Two files with the same name are not the same object |
+| Integrity value | A hash recorded when the artefact was first seen | Has the object stayed the same since | A hash proves sameness, not truth or authorship |
+| Creation time | A timestamp asserted by the source system | When the system says the record was made | Clock skew, time zones and resets can make it wrong |
+| Observation time | The time you first saw the artefact | When the examiner actually handled it | Never merge this with creation time in one cell |
+| Custody entry | A dated handover with a named holder | Who possessed it and why | A gap in the log weakens the whole chain |
+| Claim label | Observed, inferred, or unverified | How strongly the statement may be read | Switching labels mid-paragraph destroys trust |
+
+### Worked synthetic record
+
+Consider a note that says an account was active during a meeting. The weak version is one sentence: the account was logged in at 10:15. The technical version lists its parts. The source is an authentication record exported under a written mandate, not a screenshot from a chat. The artefact identifier is the exact export filename plus a hash recorded at first view. Creation time is the event time in UTC, with the clock source noted. Observation time is when the examiner opened the export, in local time, with its own clock note. The custody entry names who delivered the export and when. The observation is narrow: the record contains an authentication event for that account at that UTC time. The inference is separate: the account may have been used by its owner, but the record alone cannot prove who typed. The unverified item is whether another person had access to the credential. The finding therefore says active authentication event, not the person was present. That difference is not pedantry; it is the boundary a reviewer will test.
+
+### Signals that change the conclusion
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| Hash matches first record | The artefact is unchanged | Both copies were altered identically before hashing | Check who recorded the first hash and when |
+| Creation time earlier than observation | Normal ordering | Clock skew or backdated metadata | Record the clock source for both times |
+| Second source agrees | Corroboration | Both sources inherit the same bad clock | Find a source with an independent time base |
+| No custody entry | Unknown handling | A log exists but was not attached | Request the missing entry or mark the gap |
+
+Study these seven objects until you can name them without notes. When you meet a new topic later, ask which of them it touches. That question turns any vendor domain into a reviewable structure rather than a list of nouns.
+
+---
+
+## Fields a reviewer will look for
+
+These fields turn a statement into an address. They are descriptive, not procedural.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Artefact ID | Names one exact object in the record | export-2026-11-27A.log | That the object is authentic |
+| Hash algorithm label | Shows which digest rule was used | SHA-256 | That the source data was correct at creation |
+| UTC event time | Clock time attached to the activity itself | 2026-11-27T09:41:18Z | That the clock was accurate |
+| Observation time | When a reviewer first saw the artefact | 2026-11-28T02:10:00Z | That observation caused the event |
+| Custody entry | Names a handoff with date and role | intake, analyst R, 2026-11-28 | That no other handoff occurred |
+| Claim label | States the narrow assertion being made | observed copy matches index | That the assertion covers unexamined copies |
+
+### Interpretation errors to avoid
+
+- Calling a hash proof of truth. Record it as proof of sameness only.
+- Treating observation time as event time. Label each clock separately.
+- Saying a custody entry proves an unbroken chain. It documents only listed handoffs.
+- Reading a claim label as a conclusion about the whole case. Keep it scoped to one artefact.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -507,46 +560,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

@@ -130,6 +130,60 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of a report claim
+
+A report is not a narrative of effort. It is a set of claims, each with a source, a label, a confidence level and a limitation. Oral testimony applies the same structure under time pressure: answer the question asked, name the record, and stop at the boundary.
+
+| Report element | Technical requirement | Weak version | Review test |
+|---|---|---|---|
+| Question | States the decision the work supports | We checked the system | Can a reader name the decision |
+| Source | Names the exact record and custodian | The log showed | Can a reader find the same record |
+| Observation | Reports only what was directly visible | The user deleted it | Was intent added without evidence |
+| Inference | Shows reasoning from stated observations | Clearly malicious | Is the reasoning reversible |
+| Confidence | Uses a bounded label | Definitely | Does the label match the source strength |
+| Limitation | Names what was not checked | No issues found | Is an open question visible |
+| Counter-check | Records a source that could disagree | Nothing contradicted it | Was the check actually attempted |
+| Next action | Assigns an owner and date | Should be reviewed | Can the action be tracked |
+
+### Worked synthetic rewrite
+
+Weak draft: the employee deliberately deleted the file before the audit because they knew about the investigation. The technical rewrite begins with the boundary: the mandate covered one workstation and its audit log, not the employee's thoughts. Observation one: a directory record shows the file name was absent at a stated local time, with the clock assumption recorded. Observation two: an audit record shows a rename event at a nearby time. Counter-check: the mandate included the backup system, and no deletion event was found there on that date. Inference: rename is better supported than deletion for the examined sources, with moderate confidence. Limitation: content of the connection and intent are not established. Next action: ask the mandate owner whether a wider source is authorised, with a named owner and date. Oral version: I can state what the records showed and what they did not show; I cannot state intent from these sources. Each sentence now has an address and a boundary.
+
+### Signals that a claim needs rewriting
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| Absolute word without a source | Overclaim | A strong but unnamed record exists | Add the source or soften the label |
+| Intent from timing alone | Inference | Coincidence or automation | Find a second source |
+| No limitation paragraph | Hidden gap | The writer forgot | List what was not checked |
+| Counter-check absent | Coverage unknown | It was done but unrecorded | Record it explicitly |
+
+Practise rewriting one paragraph a week. The skill transfers directly to testimony, because the habit of stopping at the boundary is the same in writing and in speech.
+
+---
+
+## Report fields a reviewer will look for
+
+These fields map a written claim to its stated source and its stated limits. They support checking of reasoning, not verification of truth.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Claim ID | Local handle for one assertion in a report | C-017 | That the assertion is correct |
+| Source ref | Pointer to the named artefact or record | SNAP-04-B, MFT 11842 | That the artefact was authentic |
+| Label | Category assigned to the observation | Observation, not attribution | That the category is final |
+| Confidence | Author-stated degree of certainty | Moderate, based on two fields | That the confidence is calibrated |
+| Limitation | Explicit bound on the conclusion | Clock offset unverified | That no other limits exist |
+| Counter-check | Second independent field named for comparison | EventID 4624 logon type | That the comparison was performed |
+
+### Report interpretation errors to avoid
+
+- Treating a claim ID as evidence. It only organizes an assertion.
+- Reading a source ref as authentication. It points to an artefact, not its origin.
+- Calling confidence a probability. It is an author statement unless calibrated.
+- Using a limitation as proof the opposite is true. It marks an unknown only.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -511,46 +565,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

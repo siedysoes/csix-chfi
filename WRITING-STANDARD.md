@@ -19,16 +19,39 @@ writing or editing. Depth is a feature: a short article is a regression.
 
 1. Learning objectives — 5–8 measurable outcomes.
 2. Deep explanation — prose plus at least two tables; define terms on first use.
-3. ASCII flow diagram in a fenced code block, including STOP / ESCALATE gates.
-4. At least three fictional worked cases with context, constraints, decisions,
+3. **Mandatory technical depth block.** This is the part that makes an article
+   a study guide instead of a brochure. It must contain:
+   - a **technical anatomy** table naming concrete artefacts and fields, not
+     abstract categories;
+   - a **field-level reference** table with a synthetic example value and an
+     explicit "what it cannot prove" column;
+   - a **worked synthetic record** that uses those fields, states clock and
+     source assumptions, separates observation from inference, and names a
+     limitation;
+   - a **signal and counter-check** table showing what would change the
+     conclusion;
+   - a short list of **topic-specific interpretation errors** with corrections.
+4. ASCII flow diagram in a fenced code block, including STOP / ESCALATE gates.
+5. At least three fictional worked cases with context, constraints, decisions,
    and a "what this teaches" lesson. No technical procedure.
-5. Practice by section — at least eight scenario questions with answer keys in
+6. Practice by section — at least eight scenario questions with answer keys in
    `<details>` blocks. Rehearse decisions, not vocabulary.
-6. Common mistakes — a memorable list.
-7. Reusable templates and checklists the reader can copy.
-8. Glossary — at least eight terms in plain language.
-9. References and verification — official and public framework sources with
-   "verify current version" caveats.
+7. Common mistakes — a memorable list.
+8. Reusable templates and checklists the reader can copy.
+9. Glossary — at least eight terms in plain language.
+10. References and verification — official and public framework sources with
+    "verify current version" caveats.
+
+## Anti-flatness rule (effective 28 Nov 2026)
+
+Generic reviewer habits such as "name the source", "label the claim", or
+"write a limitation" may appear, but they must never be the bulk of an article.
+At least **60% of the article must be topic-specific**: concrete fields,
+concrete synthetic values, concrete interpretation traps, and a worked record
+that could not be pasted into a different topic without editing. Repeated
+boilerplate sections with no topic-specific content are to be deleted, not
+padded. If a section can be copied unchanged into another article, rewrite it
+or remove it.
 
 ## Safety and accuracy rules — read this twice
 

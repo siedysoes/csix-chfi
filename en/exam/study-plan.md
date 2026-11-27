@@ -130,6 +130,58 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of a study loop
+
+A study plan is not a calendar of reading. It is a loop that converts a question into an artefact, tests the artefact against a known answer, and records the difference. Without the artefact, progress is a feeling; with it, progress is evidence you can review.
+
+| Phase | Technical action | Artefact produced | Failure mode |
+|---|---|---|---|
+| Frame | Write one question with a source and boundary | Question card | Studying a topic nobody asked about |
+| Retrieve | Answer from memory before opening notes | Short answer with confidence label | Rereading mistaken for learning |
+| Practise | Apply the question to a synthetic record | Labelled observation table | Tool output copied without reasoning |
+| Check | Compare with ground truth or a peer | Difference note | Answer confirmed only by mood |
+| Repair | Rewrite the failed step in your own words | Corrected claim with source | Moving on after a wrong answer |
+| Space | Revisit after a delay | Updated review date | Cramming today and forgetting next week |
+
+### Worked synthetic week
+
+A learner picks one question: what is the difference between an observed timestamp and an inferred event time. On Monday they write the question and name the source they will use. On Tuesday they answer from memory and label confidence as partial. On Wednesday they open a synthetic record with a known ground truth and produce a table with two columns: observed clock value and inferred event time. They deliberately write the clock assumption beside each row. On Thursday they compare with the answer sheet and find they merged creation time with observation time in one cell. They rewrite that cell into two labelled cells and note why the mistake mattered. On Friday they explain the corrected table to a peer, who asks which source supports the inference; the learner cannot answer and adds the missing source. On the weekend they schedule the same question for review in seven days. The week produced cards, a table, a difference note, a corrected claim and a review date. Those artefacts, not hours spent, are the plan.
+
+### Signals that the plan is becoming passive
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| Many highlights, no artefact | Passive reading | Notes kept elsewhere | Produce one question card |
+| Answer always correct | Maybe too easy | Ground truth too narrow | Change one condition |
+| No peer question | Unexamined assumptions | Peer unavailable | Write the challenge yourself |
+| No spaced revisit | Short-term recall only | Schedule missing | Add a dated review row |
+
+Measure your plan by the artefacts on your desk. If a week leaves no table, no correction and no review date, you spent time with material rather than learning it.
+
+---
+
+## Study plan fields a reviewer will look for
+
+These fields show how a learner links a study question to an artefact and a later review. They describe planning only, not mastery.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Question card ID | Identifier for one study prompt | Q-DEV-012 | That the learner understood the topic |
+| Recall confidence | Learner-stated confidence before checking | Low, 2 of 5 | That recall was accurate |
+| Artefact ID | Named record used for the study prompt | MFT 11842 | That the artefact was reviewed |
+| Domain tag | Topic label attached to the study card | NTFS time fields | That the tag matches the artefact |
+| Difference note | Short note on expected versus observed value | Expected 09:10Z, record shows 09:15Z | That the cause is known |
+| Review date | Planned date for revisiting the card | 2026-12-02 | That the review happened |
+
+### Study plan interpretation errors to avoid
+
+- Treating a question card ID as knowledge. It is only a study handle.
+- Reading recall confidence as accuracy. It records a feeling before checking.
+- Assuming a review date means the review occurred. It is a plan field only.
+- Calling a difference note a root cause. It records a gap, not an explanation.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -511,46 +563,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

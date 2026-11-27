@@ -137,6 +137,59 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis keluarga artefak inti
+
+Domain inti menjadi bermakna ketika Anda bisa menyebut keluarga artefak, pertanyaan yang dijawabnya, dan cara ia bisa menyesatkan. Tabel di bawah sengaja konseptual. Mekanika pengumpulan menjadi bagian pelatihan dan lab yang sah; yang harus terbawa ke setiap pekerjaan adalah grid pembacaan ini.
+
+| Keluarga | Catatan konkret | Pertanyaan yang dijawab | Jebakan interpretasi |
+|---|---|---|---|
+| Metadata sistem berkas | Entri direktori, catatan alokasi, waktu buat dan ubah | Kapan sebuah nama atau objek muncul atau berubah | Cap waktu adalah klaim sistem, bukan bukti tindakan manusia |
+| Log host | Peristiwa autentikasi, proses, dan konfigurasi | Peristiwa apa yang dicatat sistem | Peristiwa tidak ada bisa berarti pencatatan dimatikan |
+| Keadaan memori | Daftar proses, modul termuat, dan keadaan koneksi | Apa yang residen saat pengamatan | Keadaan berubah terus dan mudah digeneralisasi berlebihan |
+| Catatan jaringan | Rekam aliran, jawaban DNS, dan entri proxy | Sistem mana berkomunikasi dan kapan | Aliran menunjukkan komunikasi, bukan isi atau niat |
+| Catatan web | Entri riwayat, objek cache, dan metadata cookie | Sumber daya mana yang diminta atau disimpan | Waktu cache bisa berarti pengambilan, bukan pembacaan |
+| Data seluler | Catatan aplikasi, entri sinkronisasi, dan pengaturan perangkat | Aplikasi atau layanan apa memegang data | Sinkronisasi cloud bisa mengubah harapan lokal |
+| Audit cloud | Peristiwa audit penyedia dan riwayat konfigurasi | Akun atau peran apa mengubah pengaturan | Jam dan retensi penyedia beda dari lokal |
+
+### Studi korelasi sintetis
+
+Seorang pembelajar menerima tiga catatan sintetis tentang sebuah server. Log host memuat peristiwa konfigurasi pukul 09.10 UTC beserta identitas peristiwa dan nama akun. Catatan sistem berkas untuk objek konfigurasi menunjukkan waktu ubah 09.12 dalam kerangka UTC yang sama, dengan tampilan waktu setempat dua jam lebih maju. Catatan aliran menunjukkan koneksi dari workstation administrasi ke server pukul 09.08. Pembelajar itu tidak menyimpulkan bahwa operator workstation menyebabkan perubahan. Ia menulis tiga pengamatan, masing-masing dengan sumber dan asumsi jamnya. Ia lalu menulis inferensi bahwa peristiwa-peristiwa itu dekat secara waktu dan mungkin terkait, dengan keyakinan sedang. Penentangnya adalah tiket perubahan: sistem tiket berada dalam lingkup, dan tidak ada tiket cocok saat pengecekan. Temuan menyatakan peristiwa yang tercatat serta urutannya, lalu keterbatasan bahwa isi koneksi tidak diketahui. Seandainya tampilan waktu setempat dibaca sebagai UTC, urutannya akan tampak mustahil; pendokumentasian asumsi jam mencegah kesalahan itu.
+
+### Sinyal yang menuntut sumber kedua
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Zona waktu beda antar catatan | Urutan tampak | Normalisasi buruk | Nyatakan aturan jam secara eksplisit |
+| Peristiwa hanya di satu log | Peristiwa tercatat | Celah pencatatan di tempat lain | Cek sumber independen |
+| Aliran tanpa isi | Komunikasi terjadi | Tidak ada bukti isi | Batasi klaim pada tingkat koneksi |
+| Jam cloud dan lokal beda | Urutan bisa bergeser | Jam penyedia berbeda | Normalkan sebelum membandingkan |
+
+Tinjau grid ini sebelum setiap latihan praktis. Saat Anda bisa menyebut apa yang dibuktikan sebuah catatan dan apa yang tidak, Anda sedang mempelajari forensik, bukan mengumpulkan output alat.
+
+---
+
+## Kolom domain yang diperiksa pengulas
+
+Kolom-kolom ini mengubah pernyataan menjadi alamat pada rekaman berkas, kejadian, proses, jaringan, awan, dan waktu. Kolom hanya menyebut klaim bukti dan batasnya.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| Nomor rekaman MFT | Indeks satu entri tabel berkas utama | MFT 11842 | Siapa yang menyebabkan entri itu ada |
+| Waktu $STANDARD_INFORMATION | Empat nilai waktu pada entri NTFS | Dibuat 2026-11-20T09:15Z | Kapan pengguna benar-benar melakukan tindakan |
+| EventID 4624 | Klasifikasi kejadian masuk log Windows | LogonType 3 pukul 09:16Z | Bahwa masuk log itu sah |
+| Nama proses | Label berkas pada rekaman proses | svchost.exe, PID 2440 | Bahwa proses itu tidak berbahaya |
+| 5-tuple aliran | Ujung sumber, ujung tujuan, dan protokol | 192.0.2.10:52144 ke 192.0.2.20:443 TCP | Siapa yang memulai sesi |
+| Offset UTC | Selisih jam lokal terhadap UTC yang dinyatakan | +07:00 | Bahwa jam tersebut tepat |
+
+### Kesalahan tafsir domain yang harus dihindari
+
+- Menganggap nomor MFT adalah seseorang. Itu alamat entri berkas saja.
+- Menyebut nilai waktu tersimpan sebagai waktu tindakan sebenarnya. Catat sebagai klaim sistem.
+- Membaca EventID 4624 sebagai persetujuan. Itu klasifikasi kejadian, bukan izin.
+- Mengira offset UTC memverifikasi ketepatan jam. Itu hanya selisih yang dinyatakan.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -528,48 +581,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

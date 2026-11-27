@@ -136,6 +136,59 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis catatan biaya dan kebijakan
+
+Pertanyaan biaya dan masa berlaku adalah masalah sumber yang cepat berubah. Tugas teknisnya memisahkan kategori biaya dari bundling pemasaran, dan kalimat kebijakan yang diamati dari aturan permanen. Catatan yang baik memungkinkan Anda menghitung ulang nanti tanpa mempercayai ingatan.
+
+| Pos | Artinya | Bukti yang disimpan | Caveat bertanggal |
+|---|---|---|---|
+| Biaya program | Jumlah yang dinyatakan penerbit untuk sertifikasi | Halaman resmi, URL, dan tanggal cek | Harga bisa berubah setelah pengecekan |
+| Biaya pelatihan | Tagihan terpisah dari penyedia | Halaman penyedia dengan tanggal dan isi | Isi bundel adalah pemasaran |
+| Akses lab atau latihan | Biaya lingkungan latihan yang sah | Syarat akses dan masa berlaku | Ketersediaan dan syarat bisa berubah |
+| Perjalanan dan waktu | Biaya yang muncul dari logistik | Estimasi sendiri dengan asumsi | Bukan fakta program |
+| Pembaruan atau pemeliharaan | Kewajiban masa depan yang dinyatakan penerbit | Kata kebijakan tepat dan tanggal | Jangan ubah menjadi aturan permanen |
+| Unit kredit atau CPD | Unit yang diklaim program atau pemberi kerja | Otoritas bernama dan aturan pengakuan | Pengakuan beda per lembaga dan wilayah |
+| Mata uang dan pajak | Efek pada jumlah akhir | Mata uang, catatan pajak, dan tanggal | Kurs bergerak terlepas dari kebijakan |
+
+### Studi catatan anggaran sintetis
+
+Seorang pembelajar menulis anggaran dengan tiga kolom: pos, jumlah, dan status sumber. Baris biaya program mengutip halaman resmi dengan tanggal cek dan berlabel teramati hanya untuk tanggal itu. Baris pelatihan mengutip halaman penyedia dan mencantumkan klaim isi bundel, berlabel pemasaran bukan kebijakan program. Baris lab mencatat lingkungan latihan yang sah dan masa aksesnya, dengan caveat bahwa syarat bisa berubah. Perjalanan dan waktu dimasukkan sebagai estimasi sendiri, jelas bukan fakta penerbit. Baris pembaruan dan kredit berlabel belum-diverifikasi karena tidak ada teks kebijakan bertanggal yang dicatat. Catatan diakhiri aturan keputusan: jangan mengeluarkan uang sebelum baris belum-diverifikasi dicek ulang pada tanggal keputusan, dan jangan menganggap jumlah apa pun permanen. Peninjau bisa mengaudit catatan karena setiap baris punya status sumber dan tanggal. Lembar hitung yang hanya berisi total akan tampak lebih rapi dan justru lebih berguna rendahnya.
+
+### Sinyal bahwa klaim biaya tidak aman
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Jumlah tanpa tanggal | Pengamatan lemah | Harga berubah | Tambahkan tanggal cek |
+| Bundel disamakan program | Kabur pemasaran | Penawaran terpisah | Sebut penerbit dan penyedia terpisah |
+| Unit kredit tanpa otoritas | Pengakuan kabur | Aturan pemberi kerja beda | Tanya lembaga pengakuan |
+| Harga dari forum | Anekdot | Wilayah atau tanggal beda | Cari halaman resmi langsung |
+
+Simpan struktur catatan ini meski Anda memutuskan tidak mengeluarkan uang. Struktur itu mencegah kesalahan paling mahal: menganggap pengamatan bertanggal sebagai aturan permanen.
+
+---
+
+## Kolom validitas yang diperiksa pengulas
+
+Kolom-kolom ini menggambarkan asal, satuan mata uang, dan batas waktu dari klaim biaya atau kebijakan. Kolom menggambarkan rekaman klaim, bukan fakta yang mendasarinya.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| URL sumber | Alamat halaman yang disebut untuk klaim | https://demo.edu/fees/2026 | Bahwa halaman dapat diakses |
+| Tanggal pengecekan | Tanggal klaim dicatat oleh penulis | 2026-11-20 | Bahwa halaman tidak berubah setelahnya |
+| Versi kebijakan | Label versi yang dinyatakan di sumber | Kebijakan biaya v3.2 | Bahwa tidak ada versi lebih baru |
+| Mata uang | Satuan moneter yang disebut bersama jumlah | USD | Bahwa nilai tukar masih mutakhir |
+| Baris biaya | Jumlah berlabel persis yang tertera di sumber | Akses lab: USD 40 per semester | Bahwa jumlah itu benar ditagihkan |
+| Klausul pembaruan | Syarat berkelanjutan biaya atau kebijakan | Tinjau setiap semester akademik | Bahwa pembaruan benar terjadi |
+
+### Kesalahan tafsir validitas yang harus dihindari
+
+- Menganggap URL sumber membuktikan isi. Itu nama lokasi, bukan halaman yang tersimpan.
+- Membaca tanggal pengecekan sebagai masa berlaku. Itu menandai saat klaim dicatat.
+- Mengira versi kebijakan adalah yang terbaru. Itu versi yang disebut di sumber.
+- Memakai klausul pembaruan sebagai bukti pembaruan. Itu syarat, bukan kejadian.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -528,48 +581,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

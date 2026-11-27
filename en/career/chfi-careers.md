@@ -130,6 +130,57 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of role fit
+
+Job titles vary, but the work behind them does not. Roles can be mapped by the artefact families they touch, the authority they require, and the deliverable they produce. That map is more useful than comparing salary stories or badge counts.
+
+| Role | Primary artefacts | Authority needed | Deliverable | Fit signal |
+|---|---|---|---|---|
+| Forensic analyst | Host, log and timeline records | Mandate for the specific case | Bounded finding with limitations | Enjoys slow reconstruction and review |
+| Incident responder | Live telemetry, memory state and flow records | Authority to act during an incident | Containment note and evidence handover | Comfortable with time pressure and clear scope |
+| eDiscovery reviewer | Mail, documents and collection inventories | Legal hold and privacy rules | Review log with redactions | Careful with third-party data |
+| Lab technician | Imaged objects and chain records | Supervised access to evidence | Custody log and examination notes | Values repeatable handling |
+| Consultant or advisor | Policies, readiness gaps and reports | Client authorisation and local rules | Recommendation with dated sources | Can explain limits to non-specialists |
+
+### Worked synthetic role choice
+
+Three practitioners describe their preferred work. The first likes reconstructing a sequence from host records and writing a finding that a reviewer can challenge. The second prefers short, authorised incident windows where volatile records matter and the handover must be immediate. The third prefers policy design, privacy boundaries and explaining limits to a board. They do not choose a title first. They map preferences to artefacts, authority and deliverables. The first maps to forensic analysis, the second to incident response, the third to advisory or readiness work. Each then names one gap: the first needs stronger timeline correlation, the second needs cleaner custody under pressure, the third needs dated source discipline. The result is a development note with three columns, not a badge shopping list. A hiring manager can read it and see what the person actually wants to do.
+
+### Signals of a poor role fit
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| You dislike documentation | Most forensic roles will frustrate you | A narrow tooling role exists | Test a report-writing exercise first |
+| You want legal authority from a badge | Wrong expectation | You need a mandated role | Ask who signs the mandate |
+| You avoid jurisdiction questions | Advisory work may be hard | Scope is local only | Confirm the actual case regions |
+| You chase every new tool | Gap analysis missing | Tooling is part of the job | Name the artefact gap first |
+
+Revisit this map whenever a job description changes. The titles will move; the artefact family, authority and deliverable usually will not.
+
+---
+
+## Fields a reviewer will look for
+
+These fields are what a reviewer will look at when checking a career claim against a synthetic study record. They name artefacts, scope, and limits only, with no procedural or qualifying force.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Role ID | Links the task to a study role, not a job title | ROLE-FOR-01 | That the holder is qualified for the role |
+| Artefact family | Groups the evidence type named in the record | Disk image manifest, log export | That the artefact was handled correctly |
+| Authority source | Names the document that defined the scope | Case assignment memo MEMO-14 | That the scope was lawful or complete |
+| Deliverable type | States the report object expected in the study | Chain log review note | That the note is accurate or accepted |
+| Jurisdiction note | Flags the rule set used for the exercise | JS-REG-07, state rule set | That the rule set applies in real practice |
+| Review owner | Identifies who signs the synthetic review | REV-OWN-03, peer reviewer | That the reviewer has formal authority |
+
+### Interpretation errors to avoid
+
+- Confusing a role ID with a qualification. Treat the ID as a study label only.
+- Reading an artefact family as proof of skill. It names a material class, not performance.
+- Assuming an authority source makes every step valid. It only defines the stated scope.
+- Treating a jurisdiction note as legal advice. It is a synthetic exercise marker.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -510,46 +561,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

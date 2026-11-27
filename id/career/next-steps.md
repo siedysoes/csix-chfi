@@ -136,6 +136,58 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis langkah berikutnya berbasis celah
+
+Sertifikasi berikutnya sebaiknya mengikuti celah yang bisa Anda sebut, bukan lencana yang belum Anda miliki. Celah adalah pertanyaan yang belum bisa Anda jawab dengan artefak yang bisa Anda tunjuk. Setelah celah ditulis, langkah belajar berikutnya menjadi spesifik dan bisa diuji.
+
+| Celah | Sinyal dalam pekerjaan | Artefak belajar berikutnya | Prasyarat |
+|---|---|---|---|
+| Keyakinan linimasa | Anda bisa mencantumkan peristiwa tetapi tidak mengurutkannya lintas jam | Linimasa ternormalkan dengan asumsi jam | Otoritas atas sumber |
+| Kedalaman memori | Klaim proses tidak punya dukungan keadaan residen | Catatan proses dan koneksi berlabel | Lab sintetis dengan keadaan diketahui |
+| Penalaran jaringan | Rekam aliran dianggap sebagai isi | Tabel klaim yang memisahkan koneksi dan isi | Akses sah ke rekaman aliran |
+| Seluler dan cloud | Sinkronisasi mengubah asumsi lokal | Peta sumber dengan jam penyedia dan perangkat | Jalur akses tertulis |
+| Kualitas laporan | Tinjauan rekan mengembalikan klaim berlebihan | Peta klaim ditulis ulang dengan keterbatasan | Peninjau yang bersedia menantang |
+| Batas hukum | Perkara melintasi yurisdiksi yang tidak Anda kuasai | Catatan yurisdiksi bertanggal dan eskalasi | Kontak hukum bernama |
+
+### Studi analisis celah sintetis
+
+Seorang praktisi meninjau lima latihan sintetis terakhir dan menandai setiap klaim sebagai didukung, sebagian, atau tidak didukung. Dua kelemahan berulang. Pertama, semua linimasa memakai satu asumsi jam, sehingga urutan lintas sumber rapuh. Kedua, tinjauan laporan dua kali mengembalikan komentar yang sama tentang bahasa mutlak. Praktisi itu menulis dua celah alih-alih memilih kredensial. Celah satu: hasilkan linimasa yang mencantumkan sumber jam pada setiap baris dan menormalkan sebelum membandingkan. Celah dua: tulis ulang satu paragraf laporan sehingga setiap klaim membawa sumber, label, dan keterbatasan. Ia memilih blok belajar singkat tentang normalisasi linimasa dan loop tinjauan rekan untuk menulis. Halaman penyedia mengiklankan lencana baru yang luas, tetapi praktisi itu tidak membelinya karena tidak ada celah yang terkait keluasan. Setelah empat minggu ia memeriksa ulang dua latihan yang sama. Latihan pertama kini punya kolom jam; latihan kedua tidak punya kalimat mutlak tanpa sumber. Bukti itu, bukan logo baru, yang menentukan langkah berikutnya.
+
+### Sinyal bahwa langkah berikutnya didorong lencana
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Tidak ada celah bernama | Keputusan terlalu cepat | Celah masih tersirat | Tulis satu pertanyaan yang belum bisa dijawab |
+| Banyak lencana, kesalahan sama | Keluasan tanpa perbaikan | Peran berbeda dibutuhkan | Tinjau tiga kesalahan terakhir |
+| Pemasaran membandingkan program | Promosi | Paling baik konteks | Beri tanggal atau buang |
+| Prasyarat tidak ada | Belajar akan mandek | Bisa dipelajari paralel | Sebut otoritas atau sumber yang hilang |
+
+Simpan log celah satu halaman. Perbarui setelah setiap latihan. Saat log itu jujur, sertifikasi berikutnya menjadi konsekuensi pekerjaan Anda, bukan pengganti pekerjaan itu.
+
+---
+
+## Kolom yang akan diperiksa peninjau
+
+Kolom-kolom ini adalah hal yang diperiksa peninjau saat mengecek langkah belajar yang diusulkan terhadap rekaman yang tersisa. Isinya menjelaskan celah, keluaran, dan batas keputusan saja, bukan petunjuk untuk bertindak.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| ID celah | Menamai pengetahuan yang belum ada pada rekaman belajar | GAP-TIME-02 | Bahwa celah itu satu-satunya yang ada |
+| ID klaim gagal | Menunjuk klaim yang tidak memiliki penopang | CLAIM-08, sebab tanpa penopang | Bahwa klaim itu salah dalam semua kasus |
+| Artefak dihasilkan | Menamai keluaran belajar yang ditambahkan setelah tinjauan | Catatan singkat tentang batas cap waktu | Bahwa keluaran itu menyelesaikan kasus |
+| Tanggal tinjauan | Mencatat kapan tinjauan sintetis dicatat | 2026-11-14 | Bahwa pekerjaan berlangsung tanpa jeda |
+| Sumber prasyarat | Menunjuk bacaan yang menjelaskan kolom tersebut | Bagian buku kerja tentang skew jam | Bahwa sumber itu bersifat otoritatif |
+| Aturan keputusan | Menyatakan syarat yang dipakai untuk menutup celah | Tutup bila catatan mencantumkan dua kolom | Bahwa aturan itu berlaku di luar latihan |
+
+### Kesalahan interpretasi yang dihindari
+
+- Mengira ID celah sebagai syarat mata kuliah. ID itu menamai konsep yang belum ada di rekaman ini.
+- Membaca klaim gagal sebagai kepalsuan terbukti. Klaim itu hanya kurang penopang dalam latihan.
+- Menjadikan tanggal tinjauan sebagai bukti total waktu belajar. Tanggal itu hanya satu titik catatan.
+- Memakai aturan keputusan di luar latihan. Aturan itu hanya syarat penilaian, bukan aturan lapangan.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -528,48 +580,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

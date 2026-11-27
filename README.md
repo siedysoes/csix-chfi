@@ -24,10 +24,13 @@ cloud actually ask you to reason about, how to write a finding that survives
 review, and how to build a safe portfolio.
 
 Each article is a **full study guide** (about 4,200–5,500 words) with learning
-objectives, deep explanations, tables, ASCII decision diagrams, fictional
-worked cases, scenario exercises with answer keys, reusable templates, a
-glossary, and dated verification notes. The material is meant to be studied,
-not skimmed.
+objectives, a mandatory technical-depth block (concrete artefact fields,
+synthetic example values, worked records, counter-checks, and interpretation
+traps), ASCII decision diagrams, fictional worked cases, scenario exercises
+with answer keys, reusable templates, a glossary, and dated verification notes.
+The material is meant to be studied, not skimmed. Generic filler is rejected
+by the [writing standard](WRITING-STANDARD.md): at least 60% of every article
+must be specific to its topic.
 
 > ⚠️ **Independent study resource.** CHFI, EC-Council, and other credential or
 > product names are trademarks of their respective owners. This project is

@@ -137,6 +137,60 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis gerbang dalam siklus penyelidikan
+
+Siklus bukan poster berisi tujuh panah. Siklus adalah deretan gerbang, dan setiap gerbang harus menghasilkan artefak yang bisa diperiksa peninjau. Pekerjaan teknisnya ada pada artefak, bukan pada panah. Saat sebuah gerbang dilewati, tahap berikutnya tetap berjalan, tetapi keluarannya membawa asumsi yang tidak dinyatakan.
+
+| Gerbang | Keputusan yang dicatat | Artefak yang dihasilkan | Biaya bila dilewati |
+|---|---|---|---|
+| Penerimaan | Pertanyaan apa yang didukung pekerjaan ini | Catatan permintaan dengan peminta dan tanggal | Analisis menjawab pertanyaan yang salah |
+| Otoritas | Siapa menyetujui kegiatan tepat ini | Mandat dan catatan lingkup | Hasil bisa tidak dipakai dan berisiko pribadi |
+| Preservasi | Apa yang bisa hilang sebelum pemeriksaan | Pemberitahuan preservasi dan daftar sumber volatil | Catatan hilang kemudian |
+| Identifikasi | Sumber mana yang masuk lingkup | Inventaris sumber dengan identitas | Bukti relevan tidak pernah diperiksa |
+| Pengumpulan | Objek apa tepat yang diambil dan atas penyerahan siapa | Daftar objek dengan hash dan entri serah terima | Sengketa rantai bukti |
+| Pemeriksaan | Apa yang benar-benar terlihat pada setiap objek | Tabel pengamatan berlabel | Output alat dianggap fakta |
+| Analisis | Apa makna pengamatan secara bersama | Peta klaim dengan keyakinan dan penentang | Cerita rapi tanpa pembatalan |
+| Pelaporan dan tinjauan | Apa yang bisa dinyatakan dan apa yang terbuka | Temuan terbatas plus catatan QA | Kesaksian berlebihan |
+
+### Studi urutan sintetis
+
+Sebuah perkara kecil dimulai dari permintaan tentang perubahan konfigurasi yang tidak terduga. Penerimaan menghasilkan pertanyaan satu paragraf dan peminta bernama. Otoritas menghasilkan mandat yang mencantumkan dua server dan mengecualikan semua endpoint. Preservasi menghasilkan catatan bahwa log retensi pendek perlu dilindungi sebelum pemeriksaan dimulai. Identifikasi menghasilkan inventaris dua server, sumber lognya, dan catatan konfigurasi, masing-masing dengan identitas. Pengumpulan menghasilkan daftar objek ekspor beserta hash serta entri serah terima dari pemilik sistem. Pemeriksaan menghasilkan baris terpisah: sebuah catatan log menunjukkan peristiwa perubahan pada waktu UTC tertentu; catatan konfigurasi menunjukkan nilai berbeda pada waktu berikutnya. Analisis memisahkan keduanya dan menambah penentang: tiket perubahan bisa menjelaskan peristiwa itu, maka sistem tiket dicek dan hasilnya dicatat sebagai tidak ada. Pelaporan menyatakan peristiwa perubahan terlihat di log, nilai konfigurasi kemudian berbeda, dan tidak ada tiket cocok pada sumber yang dicek. Pelaporan tidak menyatakan siapa yang mengubah. Keterbatasan menyebut sumber yang tidak dicek. Setiap panah dalam siklus meninggalkan artefak.
+
+### Sinyal bahwa urutan perlu dikerjakan ulang
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Jendela retensi pendek | Preservasi lebih awal | Log sudah terputar | Catat celah dan cari sumber lain |
+| Sumber tidak ada di inventaris | Masalah lingkup | Sumber ditambahkan kemudian | Perbarui inventaris dengan catatan bertanggal |
+| Hash beda dari daftar pengumpulan | Kemungkinan perubahan | Objek lain yang dipilih | Kembali ke daftar objek sebelum analisis |
+| Tiket tidak ada | Keterbatasan penting | Sistem tiket di luar lingkup | Nyatakan batas, jangan menyimpulkan niat |
+
+Latih siklus ini pada kasus sintetis sampai daftar artefak terasa alami. Targetnya bukan menghafal delapan nama, melainkan menyadari artefak mana yang hilang saat sebuah kesimpulan terdengar terlalu rapi.
+
+---
+
+## Kolom alur pemeriksaan
+
+Kolom ini menandai tahapan secara konseptual dari pertanyaan awal hingga tinjauan mutu. Kolom ini bukan urutan tindakan.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| ID pertanyaan awal | Melacak satu pertanyaan saat penerimaan | Q-014, kepemilikan kotak surel | Bahwa pertanyaan itu sudah dijawab |
+| Ref mandat | Menunjuk wewenang untuk tahap ini | MAND-2026-117, bagian 2 | Bahwa tahap berikut memakai wewenang sama |
+| ID pemberitahuan simpanan | Mengenali pemberitahuan yang menetapkan lingkup | HOLD-2026-008 | Bahwa lingkup tidak berubah kemudian |
+| ID inventaris sumber | Menyebut sumber tercantum untuk objek ini | INV-003, ekspor drive bersama | Bahwa sumber itu satu-satunya |
+| Hash objek | Menyimpan ringkasan salinan yang ditinjau | SHA-256, 9f2a41c0...c41d7b | Bahwa aslinya tidak pernah diubah |
+| Peninjau mutu | Menyebut peran yang memeriksa catatan | peninjau K, bukan penulis | Bahwa peninjau memeriksa semua sumber |
+
+### Kesalahan tafsir alur kerja
+
+- Menyamakan pertanyaan awal dengan temuan. ID hanya melacak pertanyaan, bukan jawabannya.
+- Menganggap ID pemberitahuan simpanan sebagai lingkup beku. Bisa ada perubahan kemudian.
+- Membaca hash objek sebagai bukti integritas asli. Hash menggambarkan salinan yang ditinjau.
+- Menyangka peninjau mutu menggantikan pemeriksaan sumber. Keduanya terpisah.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -530,48 +584,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

@@ -130,6 +130,59 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of a safe practice lab
+
+A lab is a controlled evidence generator. If you cannot state its ground truth, isolation, snapshot point and reset rule, it is not a lab; it is a collection of files you happen to be looking at. The technical skill is designing conditions where a wrong answer can be detected.
+
+| Component | Purpose | Artefact to keep | Failure mode |
+|---|---|---|---|
+| Isolation boundary | Keeps practice material away from real accounts | Written network and account boundary | A personal device joins the lab |
+| Synthetic case data | Gives known answers without real people | Ground-truth sheet created before practice | Real data used because it feels authentic |
+| Source inventory | Names every artefact in the exercise | List with identifiers and creation note | An unlabelled file becomes evidence |
+| Snapshot point | Defines the state under study | Snapshot identifier and time | Examiner forgets which state was examined |
+| Observation journal | Separates what was seen from what was guessed | Timestamped entries with claim labels | Tool output copied as conclusion |
+| Ground-truth check | Reveals whether the reasoning was correct | Comparison note with differences explained | Answer checked only by memory |
+| Reset rule | Returns the lab to a clean state | Reset record and date | Yesterday's contamination persists |
+
+### Worked synthetic lab session
+
+A learner builds an exercise about a missing document. Before opening anything, they write the ground truth: the document was renamed, not deleted, and a configuration record was changed at a stated time. They list the three synthetic artefacts in the exercise, each with an identifier, and record the snapshot time. They keep the exercise isolated from real accounts and note that boundary in the lab journal. During practice they write only labelled observations: a record contains a rename entry at a stated time; a configuration record shows a changed value. Their inference is that rename is a better explanation than deletion. After the session they open the ground-truth sheet and compare. They notice they initially treated a missing file as deletion, which was wrong, and record that mistake in a short error note. They then reset the lab and note the date. The learning artefact is not the correct answer. It is the comparison between reasoning and known truth, which can be repeated with a different case next week.
+
+### Signals that the lab is teaching the wrong lesson
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| No ground-truth sheet | Cannot score the exercise | The trainer keeps it privately | Ask for a known-answer summary |
+| Real account details present | Stop using the material | They are synthetic lookalikes | Confirm provenance in writing |
+| Snapshot time missing | State is ambiguous | It is recorded elsewhere | Add it to the journal before analysis |
+| No reset record | Contamination risk | Reset is automatic | Document the rule and date |
+
+A good lab makes error visible. If your practice never produces a surprise, you are probably confirming what you already believed rather than testing your reasoning.
+
+---
+
+## Lab fields a reviewer will look for
+
+These fields describe a synthetic lab record and how its observations were bounded. They are conceptual descriptors, not operating instructions.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Lab ID | Stable identifier for one teaching exercise | LAB-FS-04 | That the exercise matched a real event |
+| Snapshot ID | Label for one fixed teaching image state | SNAP-04-B | That no later change occurred outside the image |
+| Ground-truth answer | Instructor-held expected finding for scoring | MFT 11842 is the target entry | That a learner reasoned correctly |
+| Isolation boundary | Stated limit of the synthetic environment | Host-only image, no network | That a tool behaves the same in the field |
+| Observation journal entry | Time-ordered note of what was seen | Entry 07: value unchanged after reload | That the note was made at the stated time |
+| Reset date | Date the teaching image returns to baseline | 2026-11-30 | That a reset actually occurred |
+
+### Lab interpretation errors to avoid
+
+- Treating a lab ID as proof of realism. It names a teaching exercise only.
+- Reading a ground-truth answer as learner performance. Score the response separately.
+- Assuming a snapshot ID fixes time. It labels a state, not a clock reading.
+- Using an isolation boundary claim to prove tool safety. The boundary is a scope note.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -511,46 +564,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

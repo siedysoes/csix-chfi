@@ -136,6 +136,58 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis loop belajar
+
+Rencana belajar bukan kalender membaca. Rencana adalah loop yang mengubah pertanyaan menjadi artefak, menguji artefak terhadap jawaban yang diketahui, dan mencatat selisihnya. Tanpa artefak, kemajuan hanya perasaan; dengan artefak, kemajuan adalah bukti yang bisa ditinjau.
+
+| Fase | Tindakan teknis | Artefak yang dihasilkan | Pola kegagalan |
+|---|---|---|---|
+| Rumuskan | Tulis satu pertanyaan dengan sumber dan batas | Kartu pertanyaan | Mempelajari topik yang tidak ada yang menanyakan |
+| Ingat | Jawab dari ingatan sebelum membuka catatan | Jawaban singkat dengan label keyakinan | Membaca ulang dianggap belajar |
+| Latih | Terapkan pertanyaan pada rekaman sintetis | Tabel pengamatan berlabel | Output alat disalin tanpa penalaran |
+| Cek | Bandingkan dengan kebenaran dasar atau rekan | Catatan selisih | Jawaban dikonfirmasi hanya oleh perasaan |
+| Perbaiki | Tulis ulang langkah gagal dengan kata sendiri | Klaim terkoreksi dengan sumber | Lanjut saja setelah jawaban salah |
+| Jarak | Kunjungi ulang setelah jeda | Tanggal tinjau diperbarui | Menghapal hari ini dan lupa minggu depan |
+
+### Studi satu minggu sintetis
+
+Seorang pembelajar memilih satu pertanyaan: apa beda cap waktu yang teramati dan waktu kejadian yang diinferensi. Senin ia menulis pertanyaan itu dan menyebut sumber yang akan dipakai. Selasa ia menjawab dari ingatan dan memberi label keyakinan sebagian. Rabu ia membuka rekaman sintetis dengan kebenaran dasar yang diketahui dan membuat tabel dua kolom: nilai jam teramati dan waktu kejadian yang diinferensi. Ia sengaja menulis asumsi jam di samping setiap baris. Kamis ia membandingkan dengan lembar jawaban dan menemukan ia menyatukan waktu pembuatan dan waktu pengamatan dalam satu sel. Ia memecahnya menjadi dua sel berlabel dan mencatat mengapa kesalahan itu penting. Jumat ia menjelaskan tabel terkoreksi kepada rekan, yang bertanya sumber apa yang mendukung inferensinya; pembelajar tidak bisa menjawab dan menambahkan sumber yang hilang. Akhir pekan ia menjadwalkan pertanyaan sama untuk ditinjau tujuh hari kemudian. Minggu itu menghasilkan kartu, tabel, catatan selisih, klaim terkoreksi, dan tanggal tinjau. Itulah rencananya, bukan lamanya duduk.
+
+### Sinyal bahwa rencana menjadi pasif
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Banyak sorotan, tanpa artefak | Membaca pasif | Catatan disimpan di tempat lain | Buat satu kartu pertanyaan |
+| Jawaban selalu benar | Mungkin terlalu mudah | Kebenaran dasar terlalu sempit | Ubah satu kondisi |
+| Tidak ada pertanyaan rekan | Asumsi tidak diuji | Rekan tidak tersedia | Tulis tantangan sendiri |
+| Tidak ada tinjau berkala | Hanya ingatan jangka pendek | Jadwal belum ada | Tambahkan baris tinjau bertanggal |
+
+Ukur rencana Anda dari artefak di meja. Bila satu minggu tidak meninggalkan tabel, koreksi, dan tanggal tinjau, Anda menghabiskan waktu dengan materi, bukan mempelajarinya.
+
+---
+
+## Kolom rencana belajar yang diperiksa pengulas
+
+Kolom-kolom ini menunjukkan cara peserta menghubungkan pertanyaan belajar dengan artefak dan peninjauan ulang. Kolom hanya menggambarkan rencana, bukan penguasaan.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| ID kartu pertanyaan | Penanda untuk satu pertanyaan belajar | Q-DEV-012 | Bahwa peserta memahami topik |
+| Keyakinan mengingat | Keyakinan yang dinyatakan peserta sebelum pengecekan | Rendah, 2 dari 5 | Bahwa ingatan itu tepat |
+| ID artefak | Rekaman yang disebut untuk pertanyaan belajar | MFT 11842 | Bahwa artefak benar ditinjau |
+| Tag domain | Label topik pada kartu belajar | Waktu NTFS | Bahwa tag sesuai dengan artefak |
+| Catatan selisih | Catatan singkat nilai yang diharapkan versus terlihat | Diharapkan 09:10Z, rekaman 09:15Z | Bahwa penyebabnya diketahui |
+| Tanggal peninjauan | Tanggal rencana untuk mengulang kartu | 2026-12-02 | Bahwa peninjauan benar terjadi |
+
+### Kesalahan tafsir rencana belajar yang harus dihindari
+
+- Menganggap ID kartu pertanyaan sebagai pengetahuan. Itu penanda belajar saja.
+- Membaca keyakinan mengingat sebagai ketepatan. Itu perasaan sebelum pengecekan.
+- Mengira tanggal peninjauan berarti peninjauan terjadi. Itu kolom rencana saja.
+- Menyebut catatan selisih sebagai akar penyebab. Itu mencatat perbedaan, bukan penjelasan.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -528,48 +580,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

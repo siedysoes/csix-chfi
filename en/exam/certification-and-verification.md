@@ -127,6 +127,59 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of a verification note
+
+Verification is a source-handling problem. A claim only carries the weight of the ladder it came from and the date it was observed. This topic is not about memorising program facts; it is about building a note that survives when someone asks where the fact came from.
+
+| Source tier | What it can support | What it cannot support | Note to record |
+|---|---|---|---|
+| Official certification page | Program existence and current wording | Personal outcomes or guarantees | URL and check date |
+| Linked candidate policies | Procedural statements from the issuer | Unofficial interpretations | Exact policy title and date |
+| Public standards | General method language and definitions | Vendor-specific program rules | Edition and adoption status |
+| Vendor training page | Description of a training offering | Independent assessment of quality | Marketing label and date |
+| Learner story | One person's experience | General policy or result | Anecdote, not evidence |
+| Forum consensus | A hypothesis to check | Authority | Number of repeats is not a source |
+| Dated screenshot | What a page showed on that date | What it says today | Capture date and page URL |
+
+### Worked synthetic verification
+
+A study group repeats three claims: the program has a fixed number of questions, the pass mark is permanent, and a certain training bundle is required. The learner writes a verification note instead of accepting or denying them from memory. For each claim they name the source tier. None of the three has a dated official statement in their notes, so all three are labelled unverified. A fourth claim, that the program exists and is described by the issuer, is supported by the official page checked on a named date, so it is labelled observed with high confidence for that date only. A fifth claim about a general preservation principle is traced to a public standard, but the note records the edition as unverified because the group has not checked which edition is current. The note ends with a review trigger: re-open the official page before any decision about cost or scheduling. The technical result is not a longer answer. It is a table where every sentence knows its source and its confidence.
+
+### Signals that downgrade a claim
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| No date on the note | Weak observation | The page may have changed | Add a check date |
+| Screenshot only | What it showed then | Current wording may differ | Compare with the live page |
+| Forum repeats | Hypothesis | Shared misunderstanding | Find an issuer source |
+| Policy PDF without version | Unclear scope | Superseded document | Locate the current version |
+
+Use this ladder whenever a fast-changing fact appears. The habit is more valuable than any single fact, because it works for the next program and the next policy change.
+
+---
+
+## Certification fields
+
+These fields describe a claim and its limits at a conceptual level. They do not describe how a credential is issued.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Source URL | Identifies the page a claim was tied to | https://example.org/policy/chfi-v3 | That the page was reachable later |
+| Check date | Records when the source was observed | 2026-11-28 | That the page never changed |
+| Policy version | Names the edition used for the claim | v3.2, effective 2026-06-01 | That earlier editions said the same |
+| Claim label | States the narrow certification wording | course completed, not credential held | That a credential was awarded |
+| Confidence | Expresses a review judgment, not a fact | medium, source dated | That the judgment is universally shared |
+| Review trigger | Names what would prompt another look | policy version change | That a review already happened |
+
+### Interpretation errors to avoid
+
+- Treating a source URL as a permanent record. Pair it with a check date.
+- Reading a check date as proof of stability. It marks one observation.
+- Confusing course completion with a granted credential. Keep the claim label exact.
+- Taking confidence as certainty. It is a review judgment with stated limits.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -508,46 +561,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

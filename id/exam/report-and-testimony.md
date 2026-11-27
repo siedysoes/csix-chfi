@@ -136,6 +136,60 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis sebuah klaim dalam laporan
+
+Laporan bukan kisah tentang usaha. Laporan adalah kumpulan klaim, masing-masing dengan sumber, label, tingkat keyakinan, dan keterbatasan. Kesaksian lisan memakai struktur yang sama di bawah tekanan waktu: jawab pertanyaan yang diajukan, sebut catatannya, dan berhenti di batas.
+
+| Unsur laporan | Syarat teknis | Versi lemah | Uji tinjauan |
+|---|---|---|---|
+| Pertanyaan | Menyatakan keputusan yang didukung pekerjaan | Kami memeriksa sistem | Bisakah pembaca menyebut keputusannya |
+| Sumber | Menamai catatan dan pemegang tepat | Log menunjukkan | Bisakah pembaca menemukan catatan sama |
+| Pengamatan | Hanya apa yang benar-benar terlihat | Pengguna menghapusnya | Apakah niat ditambahkan tanpa bukti |
+| Inferensi | Menunjukkan penalaran dari pengamatan | Jelas jahat | Apakah penalaran bisa dibalik |
+| Keyakinan | Memakai label terbatas | Pasti | Apakah label cocok dengan kekuatan sumber |
+| Keterbatasan | Menyebut apa yang tidak dicek | Tidak ada masalah | Apakah pertanyaan terbuka terlihat |
+| Penentang | Mencatat sumber yang bisa membantah | Tidak ada yang bertentangan | Apakah pengecekan benar-benar dilakukan |
+| Tindakan berikut | Menugaskan pemilik dan tanggal | Perlu ditinjau | Apakah tindakan bisa dilacak |
+
+### Studi penulisan ulang sintetis
+
+Draf lemah: karyawan sengaja menghapus berkas sebelum audit karena mengetahui penyelidikan. Tulisan ulang teknis dimulai dari batas: mandat mencakup satu workstation dan log auditnya, bukan pikiran karyawan. Pengamatan pertama: catatan direktori menunjukkan nama berkas tidak ada pada waktu setempat tertentu dengan asumsi jam dicatat. Pengamatan kedua: catatan audit menunjukkan peristiwa penggantian nama pada waktu dekat. Penentang: mandat mencakup sistem cadangan, dan tidak ada peristiwa penghapusan ditemukan di sana pada tanggal itu. Inferensi: penggantian nama lebih didukung daripada penghapusan untuk sumber yang diperiksa, dengan keyakinan sedang. Keterbatasan: isi koneksi dan niat tidak ditetapkan. Tindakan berikut: tanyakan kepada pemilik mandat apakah sumber lebih luas diizinkan, dengan pemilik dan tanggal bernama. Versi lisan: saya bisa menyatakan apa yang ditunjukkan catatan dan apa yang tidak; saya tidak bisa menyatakan niat dari sumber ini. Setiap kalimat kini punya alamat dan batas.
+
+### Sinyal bahwa sebuah klaim perlu ditulis ulang
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Kata mutlak tanpa sumber | Klaim berlebihan | Catatan kuat tetapi tidak disebut | Tambahkan sumber atau lunakkan label |
+| Niat dari waktu saja | Inferensi | Kebetulan atau otomatisasi | Cari sumber kedua |
+| Tanpa paragraf keterbatasan | Celah tersembunyi | Penulis lupa | Cantumkan apa yang tidak dicek |
+| Penentang tidak ada | Cakupan tidak diketahui | Sudah dicek tetapi tidak dicatat | Catat secara eksplisit |
+
+Latih satu paragraf setiap minggu. Keterampilan ini pindah langsung ke kesaksian, karena kebiasaan berhenti di batas sama saja di tulisan dan di ucapan.
+
+---
+
+## Kolom laporan yang diperiksa pengulas
+
+Kolom-kolom ini memetakan klaim tertulis ke sumber dan batas yang dinyatakan. Kolom membantu pemeriksaan penalaran, bukan pembuktian kebenaran.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| ID klaim | Penanda lokal untuk satu pernyataan dalam laporan | C-017 | Bahwa pernyataan itu benar |
+| Rujukan sumber | Penunjuk ke artefak atau rekaman yang disebut | SNAP-04-B, MFT 11842 | Bahwa artefak itu asli |
+| Label | Kategori yang diberikan pada pengamatan | Pengamatan, bukan atribusi | Bahwa kategori itu final |
+| Keyakinan | Tingkat kepastian yang dinyatakan penulis | Sedang, berdasarkan dua kolom | Bahwa keyakinan itu terkalibrasi |
+| Keterbatasan | Batas tegas pada kesimpulan | Offset jam tidak diverifikasi | Bahwa tidak ada batas lain |
+| Pemeriksaan silang | Kolom kedua yang disebut untuk perbandingan | EventID 4624 jenis masuk log | Bahwa perbandingan benar dilakukan |
+
+### Kesalahan tafsir laporan yang harus dihindari
+
+- Menganggap ID klaim sebagai bukti. Itu hanya pengatur pernyataan.
+- Membaca rujukan sumber sebagai pengesahan. Itu penunjuk artefak, bukan asalnya.
+- Menyebut keyakinan sebagai probabilitas. Itu pernyataan penulis tanpa kalibrasi.
+- Memakai keterbatasan sebagai bukti kebalikannya. Itu hanya menandai ketidakpastian.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -528,48 +582,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

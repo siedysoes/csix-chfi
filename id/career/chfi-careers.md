@@ -136,6 +136,57 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis kesesuaian peran
+
+Nama jabatan berbeda-beda, tetapi pekerjaan di baliknya tidak. Peran bisa dipetakan dari keluarga artefak yang disentuh, otoritas yang dibutuhkan, dan keluaran yang dihasilkan. Peta ini lebih berguna daripada membandingkan kisah gaji atau jumlah lencana.
+
+| Peran | Artefak utama | Otoritas yang dibutuhkan | Keluaran | Sinyal cocok |
+|---|---|---|---|---|
+| Analis forensik | Catatan host, log, dan linimasa | Mandat untuk perkara tepat | Temuan terbatas dengan keterbatasan | Suka rekonstruksi pelan dan tinjauan |
+| Respon insiden | Telemetri langsung, keadaan memori, dan rekaman aliran | Otoritas bertindak saat insiden | Catatan penanganan dan serah bukti | Nyaman dengan tekanan waktu dan lingkup jelas |
+| Peninjau eDiscovery | Surat, dokumen, dan inventaris pengumpulan | Legal hold dan aturan privasi | Log tinjauan dengan penyembunyian | Teliti terhadap data pihak ketiga |
+| Teknisi lab | Objek hasil imaging dan catatan rantai | Akses terawasi ke bukti | Log penyerahan dan catatan pemeriksaan | Menghargai penanganan yang bisa diulang |
+| Konsultan atau penasihat | Kebijakan, celah kesiapan, dan laporan | Otorisasi klien dan aturan lokal | Rekomendasi dengan sumber bertanggal | Bisa menjelaskan batas pada nonspesialis |
+
+### Studi pilihan peran sintetis
+
+Tiga praktisi menggambarkan pekerjaan yang mereka sukai. Pertama suka merekonstruksi urutan dari catatan host dan menulis temuan yang bisa ditantang peninjau. Kedua lebih memilih jendela insiden singkat yang sah ketika catatan volatil penting dan serah bukti harus segera dilakukan. Ketiga lebih memilih desain kebijakan, batas privasi, dan penjelasan keterbatasan kepada dewan. Mereka tidak memilih jabatan lebih dulu. Mereka memetakan preferensi ke artefak, otoritas, dan keluaran. Yang pertama dipetakan ke analisis forensik, yang kedua ke respons insiden, yang ketiga ke penasihatan atau kesiapan. Masing-masing lalu menyebut satu celah: yang pertama perlu korelasi linimasa lebih kuat, yang kedua perlu penyerahan lebih rapi di bawah tekanan, yang ketiga perlu disiplin sumber bertanggal. Hasilnya adalah catatan pengembangan dengan tiga kolom, bukan daftar beli lencana. Manajer perekrutan bisa membacanya dan melihat apa yang benar-benar ingin dilakukan orang itu.
+
+### Sinyal ketidaksesuaian peran
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Anda benci dokumentasi | Sebagian besar peran forensik akan menjengkelkan | Ada peran alat sempit | Coba dulu latihan menulis laporan |
+|  Anda mengira lencana memberi otoritas hukum | Harapan keliru | Anda butuh peran yang bermandat | Tanya siapa yang menandatangani mandat |
+| Anda menghindari pertanyaan yurisdiksi | Peran penasihat bisa sulit | Lingkup hanya lokal | Konfirmasi wilayah perkara sebenarnya |
+| Anda mengejar setiap alat baru | Analisis celah hilang | Alat memang bagian pekerjaan | Sebut dulu celah artefaknya |
+
+Tinjau peta ini setiap kali uraian pekerjaan berubah. Jabatan akan bergerak; keluarga artefak, otoritas, dan keluaran biasanya tidak.
+
+---
+
+## Kolom yang akan diperiksa peninjau
+
+Kolom-kolom ini adalah hal yang diperiksa peninjau saat mengecek klaim karier terhadap rekaman belajar sintetis. Isinya hanya nama artefak, ruang lingkup, dan batas makna, tanpa langkah teknis atau nilai kualifikasi.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| ID peran | Mengaitkan tugas dengan peran belajar, bukan jabatan | ROLE-FOR-01 | Bahwa pemegangnya memang memenuhi syarat peran |
+| Keluarga artefak | Mengelompokkan jenis bukti yang disebut dalam rekaman | Manifest citra disk, ekspor log | Bahwa artefak ditangani dengan benar |
+| Sumber wewenang | Menamai dokumen yang menetapkan ruang lingkup | Memo penugasan kasus MEMO-14 | Bahwa ruang lingkupnya sah atau lengkap |
+| Jenis keluaran | Menyatakan objek laporan yang diharapkan dalam belajar | Catatan tinjau log rantai | Bahwa catatan itu akurat atau diterima |
+| Catatan yurisdiksi | Menandai kumpulan aturan yang dipakai dalam latihan | JS-REG-07, kumpulan aturan negara bagian | Bahwa aturan itu berlaku dalam praktik nyata |
+| Peninjau bertugas | Menunjuk siapa yang menandatangani tinjauan sintetis | REV-OWN-03, peninjau rekan | Bahwa peninjau memiliki wewenang resmi |
+
+### Kesalahan interpretasi yang dihindari
+
+- Mengira ID peran sebagai kualifikasi. ID itu hanya label dalam belajar.
+- Mengira keluarga artefak sebagai bukti keahlian. Isinya hanya kelas materi.
+- Menganggap sumber wewenang membuat semua tindakan valid. Sumber itu hanya batas ruang lingkup.
+- Menjadikan catatan yurisdiksi sebagai nasihat hukum. Isinya hanya penanda latihan sintetis.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -527,48 +578,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

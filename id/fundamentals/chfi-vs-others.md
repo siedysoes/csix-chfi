@@ -133,6 +133,56 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Perbandingan teknis: apa yang benar-benar diminta setiap jalur
+
+Membandingkan kredensial lewat gengsi tidak menghasilkan rencana belajar. Membandingkannya lewat artefak yang dilatih untuk Anda tangani justru menghasilkan keputusan. Tabel di bawah adalah peta konseptual bertanggal. Tabel ini tidak menyatakan eksklusivitas: praktisi kuat melintasi batas. Tabel ini membantu memilih batas mana yang dipelajari lebih dulu.
+
+| Jalur | Pertanyaan khas | Keluarga artefak utama | Kedalaman penalaran teknis | Batas yang diverifikasi |
+|---|---|---|---|---|
+| CHFI | Bisakah saya menjaga, memeriksa, dan melaporkan bukti digital secara bisa dipertanggungjawabkan dari banyak sumber | Catatan host, jaringan, seluler, dan cloud dalam satu perkara | Keluasan dengan penekanan pada proses dan dokumentasi | Kata-kata program di halaman resmi beserta tanggalnya |
+| GCFA | Bisakah saya merekonstruksi insiden dari bukti host dan memori | Telemetri endpoint, state proses, dan korelasi linimasa | Analisis respons insiden yang lebih dalam | Outline penerbit terkini dan prasyarat |
+| EnCE | Bisakah saya menalar bukti pada perangkat seluler | Ekstrak perangkat, data aplikasi, dan catatan sinkronisasi | Pemeriksaan spesifik perangkat dan validasi | Lingkup vendor dan batas hukum wilayah |
+| CFCE | Bisakah saya menerapkan praktik forensik umum pada perkara yang sah | Bahan perkara campuran dengan tugas penyerahan dan pelaporan | Metode penyelidikan luas dan konteks kesaksian | Yurisdiksi dan syarat lembaga |
+
+### Studi pilihan sintetis
+
+Seorang pembelajar punya tiga catatan perkara. Pertama menanyakan apakah laptop dipakai saat insiden dan membutuhkan artefak host, konteks memori, serta linimasa. Kedua menanyakan apakah data di ponsel tersinkron ke layanan lain dan membutuhkan catatan perangkat plus log penyedia. Ketiga menanyakan apakah organisasi menengah bisa menjaga bukti berguna setelah insiden dan membutuhkan kebijakan, pencatatan log, serta desain penyerahan. Pembelajar itu tidak bertanya kredensial mana paling bergengsi. Ia memetakan setiap catatan ke keluarga artefak dan otoritas yang dibutuhkan. Catatan laptop mengarah pada analisis host yang lebih dalam; catatan ponsel mengarah pada studi seluler; catatan kesiapan paling dekat dengan proses lintas sumber yang dijelaskan CHFI. Ia lalu mencatat pengamatan sumber bertanggal untuk setiap program dan membandingkannya dengan uraian pekerjaannya sendiri. Keputusannya adalah satu kalimat: pelajari CHFI untuk proses lintas sumber, lalu tambahkan jalur host atau seluler saat catatan perkara menuntutnya. Peninjau bisa menantang kalimat itu karena inputnya disebutkan.
+
+### Sinyal yang sebaiknya mengubah pilihan
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Perkara Anda sebagian besar satu keluarga perangkat | Perdalam keluarga itu | Paparan Anda sempit karena penugasan | Minta rotasi lebih luas sebelum memutus |
+| Mandat Anda mencakup kebijakan tetapi bukan perangkat | Pelajari kesiapan dan tata kelola | Otoritas bisa berkembang kemudian | Periksa ulang catatan lingkup sebelum kerja praktis |
+| Dibutuhkan log penyedia | Literasi cloud menjadi penting | Akses penyedia bisa dibatasi | Pastikan dulu jalur akses yang sah |
+| Pemasaran membandingkan angka kelulusan | Tidak ada isi teknis | Klaim promosi | Buang kecuali sumber dan sampel bertanggal |
+
+Simpan perbandingan ini sebagai tabel kerja, bukan vonis. Beri tanggal ulang setiap kali memakainya karena outline dan nama program berubah. Yang stabil adalah keluarga artefak dan pertanyaan yang harus Anda jawab tentangnya.
+
+---
+
+## Kolom pembanding antardisiplin
+
+Kolom ini membedakan ruang lingkup tiap disiplin secara konseptual. Kolom ini bukan petunjuk melakukan pemeriksaan.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| Kelompok artefak | Menggabungkan objek sejenis, bukan hasil perkara | kumpulan metadata sistem berkas | Bahwa kelompok itu lengkap |
+| Sumber wewenang | Menyebut mandat atau standar di balik tinjauan | mandat lembaga, ref 2026-04 | Bahwa mandat berlaku untuk semua artefak |
+| Pembaca laporan | Menunjukkan siapa yang diharapkan membaca hasil | tim tinjau internal | Bahwa pembaca setuju dengan metode |
+| Isyarat kedalaman | Menunjukkan tingkat rinci yang dicatat | tingkat kolom, bukan tingkat bita | Bahwa rincian lebih dalam mengubah temuan |
+| Yurisdiksi | Menyebut wilayah hukum yang dipakai | wilayah A, tinjauan perdata | Bahwa wilayah lain punya aturan sama |
+| Catatan sumber bertanggal | Mengaitkan pernyataan dengan versi dan tanggal sumber | panduan v3, 2026-09-01 | Bahwa sumber itu masih berlaku |
+
+### Kesalahan tafsir antardisiplin
+
+- Mengira kelompok artefak yang lebih luas berarti temuan lebih kuat. Lingkup dan dukungan berbeda.
+- Menjadikan pembaca laporan sebagai bukti kebenaran. Pembaca hanya menentukan konteks baca.
+- Membaca isyarat kedalaman sebagai batas eksistensi data. Isyarat itu membatasi yang dicatat.
+- Mengabaikan catatan sumber bertanggal. Aturan dapat berubah setelah versi itu.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -522,48 +572,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

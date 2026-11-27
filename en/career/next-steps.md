@@ -130,6 +130,58 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of a gap-based next step
+
+The next credential should follow a gap you can name, not a badge you lack. A gap is a question you cannot answer with an artefact you can point to. Once the gap is written, the next study step becomes specific and testable.
+
+| Gap | Signal in your work | Next learning artefact | Prerequisite |
+|---|---|---|---|
+| Timeline confidence | You can list events but cannot order them across clocks | A normalised timeline with clock assumptions | Authority for the sources |
+| Memory depth | A process claim lacks resident-state support | A labelled process and connection note | A synthetic lab with known state |
+| Network reasoning | A flow record is treated as content | A claim table separating connection from content | Access to authorised flow records |
+| Mobile and cloud | Sync changes your local assumption | A source map with provider and device clocks | Written access route |
+| Report quality | Peer review returns overclaims | A rewritten claim map with limitations | A reviewer willing to challenge |
+| Legal boundary | A case crosses a jurisdiction you do not know | A dated jurisdiction note and escalation | A named legal contact |
+
+### Worked synthetic gap analysis
+
+A practitioner reviews five recent synthetic exercises and marks each claim as supported, partial or unsupported. Two weaknesses repeat. First, every timeline used a single clock assumption, so cross-source ordering was fragile. Second, report reviews twice returned the same comment about absolute language. The practitioner writes two gaps rather than choosing a credential. Gap one: produce a timeline that states the clock source for every row and normalises before comparison. Gap two: rewrite one report paragraph so each claim carries a source, label and limitation. They choose a short study block on timeline normalisation and a peer review loop for writing. A provider page advertises a broad new badge, but the practitioner does not buy it because neither gap is about breadth. After four weeks they re-check the same two exercises. The first now has a clock column; the second has no absolute sentence without a source. That evidence, not a new logo, decides the next step.
+
+### Signals that a next step is badge-driven
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| No named gap | Decision premature | Gap is implicit | Write one question you cannot answer |
+| Many badges, same mistakes | Breadth without repair | Different roles needed | Review the last three errors |
+| Marketing compares programs | Promotion | Useful context at best | Date it or discard |
+| Prerequisite missing | Study will stall | Can be learned in parallel | Name the missing authority or source |
+
+Keep a one-page gap log. Update it after each exercise. When the log is honest, the next certification becomes a consequence of your work rather than a substitute for it.
+
+---
+
+## Fields a reviewer will look for
+
+These fields are what a reviewer will look at when checking a proposed study step against the remaining record. They describe gaps, outputs, and decision limits only, not instructions for action.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Gap ID | Names the missing knowledge shown by the study record | GAP-TIME-02 | That the gap is the only one present |
+| Failed claim ID | Points to the claim that lacked support | CLAIM-08, unsupported cause | That the claim is false in all cases |
+| Artefact produced | Names the study output added after review | Short note on timestamp limits | That the output solves the case |
+| Review date | Records when the synthetic review was logged | 2026-11-14 | That the work was continuous |
+| Prerequisite source | Identifies the reading that explains the field | Workbook section on clock skew | That the source is authoritative |
+| Decision rule | States the condition used to close the gap | Close when the note cites two fields | That the rule applies outside the exercise |
+
+### Interpretation errors to avoid
+
+- Mistaking a gap ID for a course requirement. It names a missing concept in this record.
+- Reading a failed claim as a proven falsehood. It only lacked support in that exercise.
+- Treating a review date as proof of total study time. It marks one logged review point.
+- Applying a decision rule beyond the exercise. It is a grading condition, not a field rule.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -511,46 +563,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

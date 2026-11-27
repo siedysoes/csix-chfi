@@ -136,6 +136,59 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis satu item portofolio yang aman
+
+Portofolio harus membuktikan penalaran tanpa membocorkan catatan siapa pun. Unit yang aman adalah perkara sintetis dengan jawaban diketahui, catatan metode, dan daftar sumber. Bila sebuah item baru masuk akal dengan artefak pelanggan nyata, itu bukan item portofolio; itu risiko kebocoran.
+
+| Item | Isi teknis | Risiko kebocoran | Pengganti aman |
+|---|---|---|---|
+| Pertanyaan perkara | Satu keputusan terbatas dengan mandat dinyatakan | Menyebut organisasi nyata | Ciptakan organisasi dan peran fiktif |
+| Himpunan artefak | Catatan sintetis dengan identitas | Salinan dari bukti nyata | Buat catatan sendiri |
+| Tabel cap waktu | Nilai jam, sumber, dan asumsi | Waktu kejadian nyata | Geser tanggal dan pertahankan hubungan |
+| Peta klaim | Label teramati, diinferensi, belum-diverifikasi | Orang nyata disebut | Pakai label peran |
+| Cuplikan laporan | Temuan terbatas dengan keterbatasan | Kata-kata rahasia | Tulis ulang dengan kata sendiri |
+| Catatan metode | Mengapa setiap langkah dipilih | Proses internal vendor | Jelaskan keputusan, bukan alat internal |
+| Kebenaran dasar | Jawaban diketahui dan perbandingan | Jawaban dari perkara nyata | Buat jawaban sendiri lebih dulu |
+
+### Studi entri portofolio sintetis
+
+Sebuah entri dimulai dari mandat fiktif untuk organisasi fiktif dan satu pertanyaan tentang catatan konfigurasi. Himpunan artefak dibuat di lab: tiga catatan dengan identitas dan waktu snapshot dinyatakan. Tabel cap waktu mencantumkan nilai jam, sumber, dan asumsi yang dipakai untuk perbandingan. Peta klaim memisahkan satu pengamatan dari satu inferensi serta mencantumkan satu item belum-diverifikasi. Cuplikan laporan menyatakan apa yang ditunjukkan catatan dan berhenti sebelum niat. Catatan metode menjelaskan mengapa sumber kedua dicek dan apa yang akan mengubah kesimpulan. Lembar kebenaran dasar menyebut jawaban yang dirancang dan jawaban aktual pembelajar, termasuk selisihnya. Tidak ada bagian yang mengidentifikasi orang, organisasi, penyedia, atau perkara nyata. Peninjau bisa menantang penalaran karena sumber dan asumsinya terlihat, tanpa perlu akses ke materi rahasia pihak lain. Itulah seluruh tujuan portofolio yang aman.
+
+### Sinyal untuk menghapus atau menulis ulang item
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Nama nyata dalam catatan | Risiko kebocoran | Sudah publik | Ganti dengan label peran |
+| Merek penyedia atau alat mendominasi | Pemasaran, bukan penalaran | Alat hanya sampingan | Letakkan catatan metode lebih depan |
+| Tidak ada jawaban diketahui | Tidak bisa menunjukkan kebenaran | Jawaban disimpan pribadi | Buat perkara sintetis dengan jawaban diketahui |
+| Tanpa bagian keterbatasan | Temuan berlebihan | Penulis lupa | Tambahkan satu keterbatasan eksplisit |
+
+Sebelum menerbitkan item apa pun, terapkan satu uji: apakah pembaca bisa merekonstruksi orang atau perkara nyata darinya? Bila ya, ganti detailnya dan pertahankan penalaran. Portofolio Anda harus menunjukkan penilaian, bukan akses.
+
+---
+
+## Kolom yang akan diperiksa peninjau
+
+Kolom-kolom ini adalah hal yang diperiksa peninjau saat mengecek entri portofolio terhadap rekaman kasus sintetis. Isinya menjelaskan label, catatan redaksi, dan batas penilaian, bukan metode penanganan materi nyata.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| ID kasus | Mengindeks skenario latihan di dalam portofolio | CASE-SYN-021 | Bahwa skenario berasal dari insiden nyata |
+| ID artefak sintetis | Menunjuk item rekaan yang dipakai untuk belajar | ART-SYN-021-04 | Bahwa item berasal dari sistem nyata |
+| Label peran | Menandai sudut pandang yang ditetapkan dalam latihan | Peninjau, bukan operator | Bahwa orang itu memegang peran tersebut di kerja |
+| Catatan redaksi | Mencatat kolom mana yang disembunyikan pada salinan | Disembunyikan: nama, IP, akun | Bahwa tidak ada data pribadi tersisa di mana pun |
+| Kunci jawaban | Menyimpan jawaban yang diharapkan untuk penilaian | Kunci: dua cap waktu yang cocok | Bahwa jawaban itu cocok untuk kasus lain |
+| Pemeriksaan pengungkapan | Menunjukkan keputusan pembagian rekaman | Kelas pembagian: untuk pengajaran saja | Bahwa rekaman aman untuk semua pembaca |
+
+### Kesalahan interpretasi yang dihindari
+
+- Mengira ID kasus sebagai nomor kasus nyata. ID itu hanya penanda skenario pengajaran.
+- Menyebut artefak sintetis sebagai bukti nyata. ID itu menandai item belajar, bukan asal usul.
+- Mengira catatan redaksi sebagai jaminan privasi. Catatan itu hanya daftar kolom yang disembunyikan.
+- Memakai kunci jawaban untuk semua kasus. Kunci itu hanya berlaku pada kasus sintetis ini.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -528,48 +581,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

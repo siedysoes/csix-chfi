@@ -136,6 +136,59 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis lab latihan yang aman
+
+Lab adalah pembangkit bukti yang terkontrol. Bila Anda tidak bisa menyebut kebenaran dasarnya, batas isolasinya, titik snapshot-nya, dan aturan reset-nya, itu bukan lab; itu kumpulan berkas yang kebetulan Anda lihat. Keterampilan teknisnya adalah merancang kondisi sehingga jawaban salah bisa terdeteksi.
+
+| Komponen | Tujuan | Artefak yang disimpan | Pola kegagalan |
+|---|---|---|---|
+| Batas isolasi | Menjaga bahan latihan dari akun nyata | Batas jaringan dan akun tertulis | Perangkat pribadi ikut masuk lab |
+| Data perkara sintetis | Memberi jawaban tahu tanpa orang nyata | Lembar kebenaran dasar dibuat sebelum latihan | Data nyata dipakai karena terasa autentik |
+| Inventaris sumber | Menyebut setiap artefak dalam latihan | Daftar dengan identitas dan catatan pembuatan | Berkas tanpa label dianggap bukti |
+| Titik snapshot | Menentukan keadaan yang dipelajari | Identitas snapshot dan waktu | Pemeriksa lupa keadaan mana yang diperiksa |
+| Jurnal pengamatan | Memisahkan apa yang dilihat dan ditebak | Entri bertanggal dengan label klaim | Output alat disalin sebagai kesimpulan |
+| Pemeriksaan kebenaran dasar | Menunjukkan apakah penalaran benar | Catatan perbandingan dan bedanya dijelaskan | Jawaban dicek hanya dari ingatan |
+| Aturan reset | Mengembalikan lab ke keadaan bersih | Catatan reset dan tanggal | Kontaminasi kemarin tetap ada |
+
+### Studi sesi lab sintetis
+
+Seorang pembelajar membuat latihan tentang dokumen yang hilang. Sebelum membuka apa pun, ia menulis kebenaran dasarnya: dokumen itu diganti nama, bukan dihapus, dan catatan konfigurasi diubah pada waktu tertentu. Ia mencantumkan tiga artefak sintetis dalam latihan, masing-masing dengan identitas, lalu mencatat waktu snapshot. Ia menjaga latihan tetap terpisah dari akun nyata dan menuliskan batas itu di jurnal lab. Saat berlatih ia hanya menulis pengamatan berlabel: sebuah catatan memuat entri penggantian nama pada waktu tertentu; catatan konfigurasi menunjukkan nilai berubah. Inferensinya adalah penggantian nama lebih menjelaskan daripada penghapusan. Setelah sesi ia membuka lembar kebenaran dasar dan membandingkan. Ia menyadari awalnya mengira berkas hilang berarti dihapus, lalu mencatat kesalahan itu dalam catatan singkat. Ia lalu mereset lab dan mencatat tanggalnya. Artefak pembelajarannya bukan jawaban benar, melainkan perbandingan antara penalaran dan kebenaran yang diketahui, yang bisa diulang dengan perkara berbeda minggu depan.
+
+### Sinyal bahwa lab mengajarkan pelajaran yang salah
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Tidak ada lembar kebenaran dasar | Latihan tidak bisa dinilai | Pelatih menyimpannya sendiri | Minta ringkasan jawaban tahu |
+| Detail akun nyata muncul | Hentikan pemakaian bahan itu | Semua tampak sintetis | Konfirmasi asal-usul tertulis |
+| Waktu snapshot tidak ada | Keadaan kabur | Dicatat di tempat lain | Tambahkan ke jurnal sebelum analisis |
+| Tidak ada catatan reset | Risiko kontaminasi | Reset otomatis | Dokumentasikan aturan dan tanggal |
+
+Lab yang baik membuat kesalahan terlihat. Bila latihan Anda tidak pernah memberi kejutan, Anda kemungkinan sedang mengonfirmasi keyakinan lama, bukan menguji penalaran.
+
+---
+
+## Kolom laboratorium yang diperiksa pengulas
+
+Kolom-kolom ini menggambarkan rekaman laboratorium sintetis dan batas pengamatannya. Semuanya bersifat konseptual, bukan petunjuk operasional.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| ID laboratorium | Penanda tetap untuk satu latihan mengajar | LAB-FS-04 | Bahwa latihan menyerupai kejadian nyata |
+| ID snapshot | Label untuk satu keadaan citra mengajar | SNAP-04-B | Bahwa tidak ada perubahan di luar citra |
+| Jawaban dasar | Jawaban yang disimpan pengajar untuk penilaian | MFT 11842 adalah entri sasaran | Bahwa peserta bernalar dengan benar |
+| Batas isolasi | Batas lingkungan sintetis yang dinyatakan | Citra lokal saja, tanpa jaringan | Bahwa alat berperilaku sama di lapangan |
+| Catatan pengamatan | Catatan berurutan tentang apa yang terlihat | Entri 07: nilai tetap setelah dimuat ulang | Bahwa catatan dibuat pada waktu tersebut |
+| Tanggal pengulangan | Tanggal citra kembali ke keadaan awal | 2026-11-30 | Bahwa pengulangan benar-benar terjadi |
+
+### Kesalahan tafsir laboratorium yang harus dihindari
+
+- Menganggap ID laboratorium membuktikan realisme. Itu hanya nama latihan mengajar.
+- Membaca jawaban dasar sebagai kinerja peserta. Nilai jawaban secara terpisah.
+- Mengira ID snapshot menetapkan waktu. Itu label keadaan, bukan pembacaan jam.
+- Memakai klaim batas isolasi untuk membuktikan keamanan alat. Itu catatan ruang lingkup.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -528,48 +581,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

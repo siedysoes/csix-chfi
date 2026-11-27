@@ -127,6 +127,56 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical comparison: what each path actually asks you to decide
+
+Comparing credentials by prestige produces no study plan. Comparing them by the artefacts they train you to handle does. The table below is a dated, conceptual map. It does not claim exclusivity: a strong practitioner crosses boundaries. It helps you choose which boundary to study first.
+
+| Path | Typical question | Primary artefact family | Depth of technical reasoning | Boundary to verify |
+|---|---|---|---|---|
+| CHFI | Can I preserve, examine and report digital evidence defensibly across many sources | Host, network, mobile and cloud records treated as one case | Breadth with an emphasis on process and documentation | Program wording on the official page and date |
+| GCFA | Can I reconstruct an incident from host and memory evidence | Endpoint telemetry, process state and timeline correlation | Deeper incident-response analysis | Current issuer outline and prerequisites |
+| EnCE | Can I reason about evidence held on mobile devices | Device extracts, app data and synchronisation records | Device-specific examination and validation | Vendor scope and regional legal limits |
+| CFCE | Can I apply general forensic practice to a lawful case | Mixed case material with custody and reporting duties | Broad investigative method and testimony context | Jurisdiction and agency eligibility |
+
+### Worked synthetic choice
+
+A learner has three case notes. The first asks whether a laptop was used during an incident and needs host artefacts, memory context and a timeline. The second asks whether data on a phone was synchronised to another service and needs device records plus provider logs. The third asks whether a mid-size organisation can keep useful evidence after an incident and needs policy, logging and custody design. The learner does not ask which credential looks more impressive. They map each note to its artefact family and required authority. The laptop note points toward deeper host analysis; the phone note points toward mobile-specific study; the readiness note is closest to the cross-source process that CHFI describes. They then record a dated source observation for each program and compare those notes with their own job description. The decision is a sentence: study CHFI for cross-source process, then add a host-depth or mobile-depth path when the case notes demand it. A reviewer can challenge that sentence because its inputs are named.
+
+### Signals that should change your choice
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| Your cases are mostly one device family | Go deeper on that family | Your exposure is narrow by assignment | Ask for a broader rotation before deciding |
+| Your mandate covers policy but not devices | Study readiness and governance | Authority may expand later | Re-check the scope note before practical work |
+| A provider log is needed | Cloud-literacy matters | Provider access may be restricted | Confirm lawful access route first |
+| Marketing compares pass rates | Nothing technical | A promotional claim | Discard unless source and sample are dated |
+
+Keep the comparison as a working table, not a verdict. Re-date it whenever you use it, because outlines and program names change. The stable part is the artefact family and the question you must answer about it.
+
+---
+
+## Comparison fields across disciplines
+
+These fields separate the scope of each discipline at a conceptual level. They do not describe how to perform an examination.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Artefact family | Groups related objects by type, not by case outcome | filesystem metadata set | That the group is complete |
+| Authority source | Names the mandate or standard behind the review | agency mandate, ref 2026-04 | That the mandate applies to every artefact |
+| Report audience | Identifies who is expected to read the output | internal review board | That the reader agrees with the method |
+| Depth signal | Shows level of detail recorded in the note | field-level, not byte-level | That deeper detail would change the finding |
+| Jurisdiction | Names the legal area used for the note | state A, civil review | That other areas share the same rule |
+| Dated source note | Ties a statement to a source version and date | guide v3, 2026-09-01 | That the source is still current |
+
+### Interpretation errors to avoid
+
+- Assuming a broader artefact family means a stronger finding. Scope and support are separate.
+- Treating report audience as proof of correctness. Audience only sets reading context.
+- Reading a depth signal as a limit on what exists. It limits what was recorded.
+- Ignoring the dated source note. A rule can change after the stated version.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -505,46 +555,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

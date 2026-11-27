@@ -130,6 +130,59 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of a cost and policy record
+
+Money and validity questions are fast-changing source problems. The technical task is to separate a cost category from a marketing bundle, and an observed policy sentence from a permanent rule. A good record lets you recalculate later without trusting memory.
+
+| Line | What it means | Evidence to keep | Dated caveat |
+|---|---|---|---|
+| Program fee | Amount stated by the issuer for the certification | Official page, URL and check date | Price can change after the check |
+| Training fee | Separate charge from a provider | Provider page with date and inclusions | Bundle contents are marketing |
+| Lab or practice access | Cost of authorised practice environments | Access terms and period | Availability and terms can change |
+| Travel and time | Costs created by logistics | Your own estimate with assumptions | Not a program fact |
+| Renewal or maintenance | Future obligation stated by the issuer | Exact policy wording and date | Do not convert into a permanent rule |
+| Credit or CPD units | Units claimed by a program or employer | Named authority and recognition rule | Recognition differs by body and region |
+| Currency and tax | Effects on the final amount | Currency, tax note and date | Rates move independently of policy |
+
+### Worked synthetic budget note
+
+A learner writes a budget with three columns: line, amount and source status. The program fee row cites the official page with a check date and is marked observed for that date only. The training row cites a provider page and lists what the bundle claims to include, marked as marketing rather than program policy. The lab row notes an authorised practice environment and its access period, with the caveat that terms may change. Travel and time are entered as the learner's own estimate, clearly not an issuer fact. Renewal and credit rows are marked unverified because no dated policy text was recorded. The note ends with a decision rule: do not commit money until the unverified rows are re-checked on the decision date, and do not treat any amount as permanent. A reviewer can audit the note because every row has a source status and a date. A spreadsheet with totals but no source statuses would look more finished and be less useful.
+
+### Signals that a cost claim is unsafe
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| Amount without date | Weak observation | Price changed | Add a check date |
+| Bundle equals program | Marketing blur | Separate offerings | Name the issuer and provider separately |
+| Credit units without authority | Unclear recognition | Employer rule differs | Ask the recognising body |
+| Forum price report | Anecdote | Region or date differs | Find the live official page |
+
+Keep this record structure even if you decide not to spend anything. It prevents the most expensive error: treating a dated observation as a permanent rule.
+
+---
+
+## Validity fields a reviewer will look for
+
+These fields describe the stated provenance, currency, and time limits of a fee or policy claim. They describe a claim record, not the underlying fact.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Source URL | Address of the page named for a claim | https://demo.edu/fees/2026 | That the page was reachable |
+| Check date | Date the claim was recorded by the author | 2026-11-20 | That the page was unchanged later |
+| Policy version | Version label stated on the source | Fee policy v3.2 | That no newer version exists |
+| Currency | Monetary unit stated with an amount | USD | That the exchange rate is current |
+| Fee line | Exact labelled amount shown in the source | Lab access: USD 40 per term | That the amount was charged |
+| Renewal clause | Stated condition for a fee or policy to continue | Review each academic term | That renewal actually occurred |
+
+### Validity interpretation errors to avoid
+
+- Treating a source URL as proof of content. It names a location, not a captured page.
+- Reading a check date as a validity period. It marks when a claim was recorded.
+- Assuming a policy version is the latest. It is only the version named in the source.
+- Using a renewal clause as evidence of renewal. It states a condition, not an event.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -511,46 +564,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

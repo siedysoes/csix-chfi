@@ -131,6 +131,59 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of the artefact families
+
+Core domains become meaningful when you can name the artefact family, the question it answers, and the way it can mislead. The table below is deliberately conceptual. The mechanics of collection belong in authorised training and labs; what must transfer to every job is this reading grid.
+
+| Family | Concrete records | Question answered | Interpretation trap |
+|---|---|---|---|
+| File-system metadata | Directory entries, allocation records, creation and modification times | When a name or object appeared or changed | Time stamps are claims by a system, not proof of human action |
+| Host logs | Authentication, process and configuration events | Which event was recorded by the system | A missing event may mean logging was disabled |
+| Memory state | Process list, loaded modules and connection state at a moment | What was resident when observed | The state changes constantly and is easy to overgeneralise |
+| Network records | Flow records, DNS answers and proxy entries | Which systems communicated and when | A flow shows communication, not content or intent |
+| Web records | History entries, cache objects and cookie metadata | Which resource was requested or stored | Cache times may reflect retrieval, not reading |
+| Mobile data | App records, synchronisation entries and device settings | Which app or service held data | Cloud sync can rewrite local expectations |
+| Cloud audit | Provider audit events and configuration history | Which account or role changed a setting | Provider clocks and retention differ from local ones |
+
+### Worked synthetic correlation
+
+A learner receives three synthetic records about a server. A host log contains a configuration event at 09:10 UTC with an event identifier and an account name. A file-system record for a configuration object shows a modification time of 09:12 in the same UTC frame, with a separate local-time display that is two hours ahead. A flow record shows a connection from an administrative workstation to the server at 09:08. The learner does not conclude that the workstation operator caused the change. They write three observations, each with its source and clock assumption. They then write an inference that the events are temporally close and could be related, with moderate confidence. The counter-check is a change ticket: the ticket system was in scope, and no matching ticket was found at the time of the check. The finding states the recorded events and their order, then states the limitation that content of the connection is unknown. If the local-time display had been read as UTC, the order would have looked impossible; documenting the clock assumption prevented that error.
+
+### Signals that require a second source
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| Time zones differ across records | Apparent sequence | Bad normalisation | State the clock rule explicitly |
+| Event present in one log only | A recorded event | Logging gap elsewhere | Check an independent source |
+| Flow record without content | Communication happened | No proof of what was sent | Keep the claim at connection level |
+| Cloud and local clocks disagree | Order may shift | Different provider clock | Normalise before comparing |
+
+Revise this grid before any practical exercise. When you can say what a record proves and what it cannot, you are studying forensics rather than collecting tool output.
+
+---
+
+## Domain fields a reviewer will look for
+
+These fields turn a statement into an address across file, event, process, network, cloud, and time records. They name evidence claims and their limits only.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| MFT record number | Index of one master file table entry | MFT 11842 | Who caused the entry to exist |
+| $STANDARD_INFORMATION times | Four time values stored on an NTFS entry | Created 2026-11-20T09:15Z | When a user actually performed an act |
+| EventID 4624 | Windows logon event classification | LogonType 3 at 09:16Z | That the logon was authorized |
+| Process name | Executable label in a process record | svchost.exe, PID 2440 | That the process was benign |
+| Flow 5-tuple | Source and destination endpoints plus protocol | 192.0.2.10:52144 to 192.0.2.20:443 TCP | Who initiated the session |
+| UTC offset | Stated offset between local clock and UTC | +07:00 | That the clock was correct |
+
+### Domain interpretation errors to avoid
+
+- Treating an MFT number as a person. It addresses a file-system entry only.
+- Calling a stored time value the true act time. Record it as a system claim.
+- Reading EventID 4624 as approval. It classifies an event, not permission.
+- Assuming a UTC offset verifies clock accuracy. It only states a declared offset.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -511,46 +564,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 

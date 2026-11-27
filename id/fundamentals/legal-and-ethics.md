@@ -133,6 +133,59 @@ kosakata, bukan menerapkannya.
 
 ---
 
+## Anatomi teknis otoritas dan penyerahan bukti
+
+Otoritas bukan perasaan bahwa permintaan itu masuk akal. Otoritas adalah dokumen dengan kolom yang bisa dibaca orang yang tidak hadir di ruangan. Penyerahan bukti adalah ide yang sama yang diterapkan pada objek: rantai bertanggal yang menyebut siapa memegang apa dan mengapa. Ini adalah kontrol teknis meski bahasanya hukum, karena kontrol ini menentukan artefak mana yang boleh diperiksa, oleh siapa, dan dengan batas apa.
+
+| Kolom atau catatan | Efek teknis | Bukti yang disimpan | Pola kegagalan |
+|---|---|---|---|
+| Identitas mandat | Menentukan pertanyaan apa yang boleh dijawab | Nomor dokumen, tanggal, dan penyetuju bernama | Bekerja dari permintaan lisan |
+| Daftar lingkup | Menyebut sistem yang masuk dan yang dikecualikan | Daftar masuk dan keluar tertulis | Kegentingan diam-diam melebarkan batas |
+| Catatan yurisdiksi | Menyatakan aturan mana yang menguasai lokasi data | Wilayah bernama dan kontak hukum | Mengira aturan satu negara ikut berpindah |
+| Penanda pihak ketiga | Menandai data milik orang di luar perkara | Catatan minimalisasi dan rencana penyembunyian | Mengambil semuanya karena mudah |
+| Pemberitahuan legal hold | Menjaga catatan yang akan dihapus | Tanggal notice dan sistem yang dicakup | Membiarkan penghapusan rutin berjalan |
+| Entri penyerahan | Membuat serah terima bertanggal untuk satu objek | ID artefak, pemegang, waktu, dan alasan | Celah yang tidak bisa dijelaskan siapa pun |
+| Catatan privasi | Membatasi apa yang boleh dilaporkan | Kelas data dan aturan pengungkapan | Membagikan lebih dari yang dibutuhkan pertanyaan |
+
+### Studi batas sintetis
+
+Sebuah permintaan meminta pemeriksa melihat kotak masuk cloud dari mantan karyawan. Mandat menyebut organisasi sebagai pemegang, tanggal persetujuan, dan pertanyaan tepat tentang catatan bisnis. Lingkup mencakup kotak masuk serta log auditnya, tetapi tidak perangkat pribadi dan pesan keluarga. Catatan yurisdiksi menyebut wilayah penyimpanan penyedia dan menamai kontak hukum yang mengonfirmasi jalurnya. Penanda pihak ketiga menandai pesan dengan penerima lain, sehingga rencana laporan akan menyembunyikan nama yang tidak terkait. Pemberitahuan legal hold dicatat dengan tanggalnya, dan aturan retensi yang akan menghapus pesan lama dicatat sebagai ditangguhkan untuk sistem yang tercakup. Entri penyerahan pertama mengidentifikasi objek ekspor, hash-nya, pemegang yang menyerahkan, dan waktu pengamatan. Saat pemeriksa menemukan foto pribadi dalam ekspor, ia tidak memeriksanya lebih lanjut; ia mencatat bahwa item di luar lingkup muncul dan melakukan eskalasi. Temuan akhir hanya menjawab pertanyaan bisnis. Pelajaran teknisnya adalah batas itu menghasilkan keputusan, bukan perdebatan soal rasa penasaran.
+
+### Sinyal yang menuntut gerbang STOP atau ESCALATE
+
+| Sinyal | Mendukung | Bisa juga berarti | Pemeriksaan berikutnya |
+|---|---|---|---|
+| Lingkup mengecualikan sistem yang ditanyakan | Jangan periksa | Catatan lingkup sudah usang | Minta amandemen tertulis |
+| Data pihak ketiga muncul | Minimalisasi diperlukan | Data itu justru inti pertanyaan | Eskalasi dengan deskripsi spesifik |
+| Jam atau wilayah berubah antar catatan | Perbandingan bisa tidak aman | Log lintas wilayah yang wajar | Normalkan dengan aturan tertulis |
+| Celah penyerahan | Rantai melemah | Entri salah arsip | Temukan catatannya atau tandai celah |
+
+Perlakukan setiap kolom di atas sebagai sesuatu yang bisa Anda tunjuk dalam dokumen. Bila tidak bisa, Anda bergantung pada kepercayaan, bukan otoritas. Di situlah inti praktis etika dalam jalur ini.
+
+---
+
+## Kolom hukum dan etika
+
+Kolom-kolom ini merangkum batas wewenang dan kewajiban secara konseptual. Kolom ini tidak memberikan nasihat hukum.
+
+| Kolom atau nilai | Makna teknis | Contoh dari rekaman sintetis | Apa yang tidak bisa dibuktikan |
+|---|---|---|---|
+| ID mandat | Mengaitkan tinjauan dengan wewenang tertulis | MAND-2026-117 | Bahwa wewenang mencakup seluruh perkara |
+| Daftar lingkup | Mencantumkan jenis objek dalam mandat | tajuk surel, entri kalender | Bahwa jenis di luar daftar tidak relevan |
+| Catatan yurisdiksi | Mencatat forum yang aturannya dipertimbangkan | wilayah A, lampiran kebijakan kerja | Bahwa satu forum mengatur semua pihak |
+| Penanda pihak ketiga | Menandai data milik pihak di luar perkara | penanda = campuran pihak ketiga | Bahwa persetujuan telah diberikan |
+| Tanggal penahanan hukum | Mencatat saat kewajiban simpanan dicatat | 2026-11-20 | Bahwa tidak ada kewajiban sebelumnya |
+| Nama penanggung jawab | Menyebut peran yang bertanggung jawab atas rekaman | pejabat rekaman, unit B | Bahwa orang itu sendiri yang membuat data |
+
+### Kesalahan tafsir hukum dan etika
+
+- Membaca ID mandat sebagai izin tanpa batas. Periksa juga daftar lingkupnya.
+- Menganggap catatan yurisdiksi sebagai aturan universal. Forum lain bisa berbeda.
+- Menyangka penanda pihak ketiga menyelesaikan soal persetujuan. Penanda hanya mencatat kategori.
+- Memakai tanggal penahanan hukum untuk meniadakan kewajiban awal. Tanggal itu hanya catatan.
+
+---
+
 ## Tempat kerja yang baik sering gagal
 
 Setiap baris di bawah menggambarkan jalan pintas yang diambil sebelum catatan
@@ -524,48 +577,6 @@ kembali ke gerbang terkait dan memperbaiki catatan selagi konteksnya masih segar
 Dalam perkara yang sibuk, catatan yang tidak lengkap tetapi jujur jauh lebih
 berguna daripada catatan yang rapi tetapi memiliki celah senyap. Simpan tabel
 pemeriksaan ini di samping templat Anda dan pakai sebelum setiap serah terima.
-
----
-
-## Pemeriksaan terakhir: tiga pertanyaan peninjau
-
-Sebelum catatan meninggalkan meja Anda, bayangkan seorang peninjau yang belum
-pernah bertemu Anda dan tidak punya alasan untuk mempercayai nada tulisan Anda.
-Peninjau itu mengajukan tiga pertanyaan dengan urutan ini. Jawabannya pendek,
-tetapi menuliskannya mengubah kualitas semua bagian di atasnya.
-
-| Pertanyaan peninjau | Jawaban lemah | Jawaban kuat |
-|---|---|---|
-| Bisakah Anda menunjukkan sumbernya? | Ada di suatu tempat dalam log. | Identitas sumber, hash artefak, waktu pengamatan, dan pemegang tercatat. |
-| Apakah Anda mempertimbangkan yang sebaliknya? | Saya tidak melihat apa pun lagi. | Sumber kedua bernama sudah dicek dan hasil negatifnya tercatat. |
-| Apa yang Anda biarkan terbuka? | Tidak ada. | Dua keterbatasan dinyatakan dengan pemilik dan tanggal tindak lanjut. |
-
-Pertanyaan pertama mengubah pernyataan menjadi alamat. Peninjau seharusnya bisa
-mendatangi artefak yang sama dan melihat hal yang sama dengan Anda; itulah
-sebab identitas dan waktu lebih penting daripada kata sifat. Bila artefak tidak
-bisa disebut, pernyataan itu sebaiknya tinggal di bagian catatan kerja, bukan di
-temuan. Di situlah letak beda antara pernyataan dan klaim yang didukung bukti,
-dan itulah alasan paling umum sebuah pekerjaan yang teliti dikirim kembali.
-
-Pertanyaan kedua menanyakan apakah Anda mencari materi yang bisa melemahkan
-jawaban Anda. Kebanyakan analis secara alami mengumpulkan dukungan untuk
-penjelasan pertama yang masuk akal. Mencatat pemeriksaan penentang, meskipun
-tidak menemukan apa pun, menunjukkan bahwa kesimpulan bertahan setelah ada
-usaha untuk membuktikannya salah. Pertanyaan itu juga memberi pembaca ukuran
-cakupan: alternatif yang tidak dicek adalah wilayah yang belum diketahui,
-sedangkan alternatif yang dicek lalu ditolak adalah informasi.
-
-Pertanyaan ketiga berkaitan dengan bentuk kejujuran. Setiap pemeriksaan punya
-celah: catatan yang tidak pernah dibuat, sumber di luar mandat, jam yang
-bertentangan, atau waktu yang habis. Menyebut celah itu bukan pengakuan
-pekerjaan buruk. Itu adalah langkah yang memungkinkan manajer memutuskan apakah
-perlu pekerjaan tambahan, teknisi memutuskan di mana menambah pencatatan log,
-dan peninjau memutuskan seberapa besar bobot temuan. Laporan yang mengklaim
-tidak punya pertanyaan terbuka biasanya belum melihat cukup jauh.
-
-Jawab ketiga pertanyaan dalam blok pendek di akhir setiap catatan. Kebiasaan ini
-hanya memakan satu menit dan mencegah sebagian besar pekerjaan ulang setelah
-serah terima.
 
 ---
 

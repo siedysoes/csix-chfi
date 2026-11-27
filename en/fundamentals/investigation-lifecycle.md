@@ -131,6 +131,60 @@ artefact for a concept, you are repeating vocabulary rather than applying it.
 
 ---
 
+## Technical anatomy of the lifecycle gates
+
+A lifecycle is not a poster with seven arrows. It is a sequence of gates, and each gate must produce an artefact that a reviewer can inspect. The technical work is the artefact, not the arrow. When a gate is skipped, the next stage still runs, but its output carries an unstated assumption.
+
+| Gate | Decision to record | Artefact produced | Cost of skipping |
+|---|---|---|---|
+| Intake | What question does this work support | Request note with requester and date | Analysis answers the wrong question |
+| Authority | Who approved this exact activity | Mandate and scope note | Work may be unusable and personally risky |
+| Preservation | What could disappear before examination | Preservation notice and volatile-source list | Missing records later |
+| Identification | Which sources are in scope | Source inventory with identifiers | Relevant evidence never examined |
+| Collection | What exact objects were taken, under whose custody | Object list with hash and handover entry | Chain disputes |
+| Examination | What is directly visible in each object | Labelled observation table | Tool output mistaken for fact |
+| Analysis | What do observations mean together | Claim map with confidence and counter-check | A neat story with no disproof |
+| Reporting and review | What can be stated and what remains open | Bounded finding plus QA record | Overstated testimony |
+
+### Worked synthetic sequence
+
+A small case starts with a request about an unexpected configuration change. Intake produces a one-paragraph question and a named requester. Authority produces a mandate that lists two servers and excludes all endpoints. Preservation produces a note that short-retention logs should be protected before examination begins. Identification produces an inventory of the two servers, their log sources, and their configuration records, each with an identifier. Collection produces a list of exported objects with hashes and a handover entry from the system owner. Examination produces separate rows: one log record shows a change event at a stated UTC time; a configuration record shows a different value at a later time. Analysis keeps them separate and adds a counter-check: a change ticket could explain the event, so the ticket system is checked and the result recorded as absent. Reporting states that a change event is visible in the log, that the configuration value later differed, and that no matching ticket was found in the checked source. It does not state who made the change. The limitation names the unchecked source. Every arrow in the lifecycle has left an artefact behind.
+
+### Signals that the sequence needs rework
+
+| Signal | Supports | Could also mean | Next check |
+|---|---|---|---|
+| Short retention window | Preserve early | The log was already rotated | Record the gap and search another source |
+| Source not in inventory | Scope problem | It was added later | Update the inventory with a dated note |
+| Hash differs from collection list | Possible change | A different object was selected | Return to the object list before analysis |
+| Ticket absent | Limitations matter | Ticket system was outside scope | State the boundary instead of inferring intent |
+
+Practise the lifecycle on synthetic cases until the artefact list feels natural. The goal is not to memorise eight names. It is to notice which artefact is missing when a conclusion sounds too clean.
+
+---
+
+## Lifecycle fields
+
+These fields mark stages from the intake question to quality review at a conceptual level. They are not a sequence of actions.
+
+| Field or value | Technical meaning | Example from a synthetic record | What it cannot prove |
+|---|---|---|---|
+| Intake question ID | Tracks one question posed at intake | Q-014, ownership of mailbox | That the question was answered |
+| Mandate ref | Points to the authority for this stage | MAND-2026-117, section 2 | That later stages reuse the same authority |
+| Preservation notice ID | Identifies the notice that defined scope | HOLD-2026-008 | That scope never changed later |
+| Source inventory ID | Names the listed source for this object | INV-003, shared drive export | That the source was the only one |
+| Object hash | Stores a digest of the examined copy | SHA-256, 9f2a41c0...c41d7b | That the original was never altered |
+| QA reviewer | Names the role that checked the note | reviewer K, not author | That the reviewer verified every source |
+
+### Interpretation errors to avoid
+
+- Confusing an intake question with a finding. An ID tracks a question, not its answer.
+- Treating a preservation notice ID as a frozen scope. Later amendments can exist.
+- Reading an object hash as proof of original integrity. It describes the examined copy.
+- Assuming a QA reviewer replaces source checking. Review and sourcing are separate.
+
+---
+
 ## Where good work fails
 
 Every row below describes a shortcut taken before a record existed. The table
@@ -513,46 +567,6 @@ relevant gate and fix the record while the context is still fresh. In a busy
 case, an incomplete but honest note is far more useful than a polished note with
 silent gaps. Keep the check table beside your template and use it before every
 handover.
-
----
-
-## A final pass: three questions reviewers ask
-
-Before a note leaves your desk, imagine a reviewer who has not met you and has
-no reason to trust your tone. That reviewer asks three questions, in this order.
-The answers are short, but writing them changes the quality of everything above
-them.
-
-| Reviewer question | Weak answer | Strong answer |
-|---|---|---|
-| Can you show the source? | It was in the log somewhere. | Source identifier, artefact hash, observation time, and custodian are recorded. |
-| Did you consider the opposite? | I did not see anything else. | A named second source was checked and the negative result is recorded. |
-| What did you leave open? | Nothing. | Two limitations are stated with an owner and a follow-up date. |
-
-The first question turns a statement into an address. A reviewer should be able
-to go to the same artefact and see the same thing you saw, which is why an
-identifier and a time matter more than an adjective. If the artefact cannot be
-named, the statement belongs in a working-notes section, not in a finding. This
-is the difference between an assertion and an evidence-backed claim, and it is
-the most common reason a careful piece of work gets sent back.
-
-The second question asks whether you looked for material that would weaken your
-answer. Most analysts naturally collect support for the first explanation that
-made sense. Recording a counter-check, even when it found nothing, shows that
-the conclusion survived an attempt to break it. It also gives the reader a
-measurement of coverage: an unchecked alternative is unknown territory, while
-a checked and rejected alternative is information.
-
-The third question is about the shape of honesty. Every examination has gaps:
-records that were not kept, sources outside the mandate, clocks that disagree,
-or time that ran out. Naming those gaps is not a confession of poor work. It is
-the step that lets a manager decide whether to commission more work, an engineer
-decide where to add logging, and a reviewer decide how much weight to give the
-finding. A report that claims to have no open questions usually has not looked
-hard enough.
-
-Answer the three questions in a short block at the end of every note. The
-habit takes a minute and prevents most of the rework that follows a handover.
 
 ---
 
